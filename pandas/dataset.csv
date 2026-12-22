@@ -1,0 +1,892 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked,Deck,Surname,Alone,Milf
+1,0,3,"Braund, Mr. Owen Harris",male,22.0,1,0,A/5 21171,7.25,Without Cabin,S,On Deck,Braund,With Family,Not Milf
+2,1,1,"Cumings, Mrs. John Bradley (Florence Briggs Thayer)",female,38.0,1,0,PC 17599,71.2833,C85,C,In Cabin,Cumings,Alone,Not Milf
+3,1,3,"Heikkinen, Miss. Laina",female,26.0,0,0,STON/O2. 3101282,7.925,Without Cabin,S,On Deck,Heikkinen,Alone,Not Milf
+4,1,1,"Futrelle, Mrs. Jacques Heath (Lily May Peel)",female,35.0,1,0,113803,53.1,C123,S,In Cabin,Futrelle,With Family,Not Milf
+5,0,3,"Allen, Mr. William Henry",male,35.0,0,0,373450,8.05,Without Cabin,S,On Deck,Allen,With Family,Not Milf
+6,0,3,"Moran, Mr. James",male,,0,0,330877,8.4583,Without Cabin,Q,On Deck,Moran,With Family,Not Milf
+7,0,1,"McCarthy, Mr. Timothy J",male,54.0,0,0,17463,51.8625,E46,S,In Cabin,McCarthy,Alone,Not Milf
+8,0,3,"Palsson, Master. Gosta Leonard",male,2.0,3,1,349909,21.075,Without Cabin,S,On Deck,Palsson,With Family,Not Milf
+9,1,3,"Johnson, Mrs. Oscar W (Elisabeth Vilhelmina Berg)",female,27.0,0,2,347742,11.1333,Without Cabin,S,On Deck,Johnson,With Family,Not Milf
+10,1,2,"Nasser, Mrs. Nicholas (Adele Achem)",female,14.0,1,0,237736,30.0708,Without Cabin,C,On Deck,Nasser,With Family,Not Milf
+11,1,3,"Sandstrom, Miss. Marguerite Rut",female,4.0,1,1,PP 9549,16.7,G6,S,In Cabin,Sandstrom,With Family,Not Milf
+12,1,1,"Bonnell, Miss. Elizabeth",female,58.0,0,0,113783,26.55,C103,S,In Cabin,Bonnell,Alone,Not Milf
+13,0,3,"Saundercock, Mr. William Henry",male,20.0,0,0,A/5. 2151,8.05,Without Cabin,S,On Deck,Saundercock,Alone,Not Milf
+14,0,3,"Andersson, Mr. Anders Johan",male,39.0,1,5,347082,31.275,Without Cabin,S,On Deck,Andersson,With Family,Not Milf
+15,0,3,"Vestrom, Miss. Hulda Amanda Adolfina",female,14.0,0,0,350406,7.8542,Without Cabin,S,On Deck,Vestrom,Alone,Not Milf
+16,1,2,"Hewlett, Mrs. (Mary D Kingcome) ",female,55.0,0,0,248706,16.0,Without Cabin,S,On Deck,Hewlett,Alone,Not Milf
+17,0,3,"Rice, Master. Eugene",male,2.0,4,1,382652,29.125,Without Cabin,Q,On Deck,Rice,With Family,Not Milf
+18,1,2,"Williams, Mr. Charles Eugene",male,,0,0,244373,13.0,Without Cabin,S,On Deck,Williams,With Family,Not Milf
+19,0,3,"Vander Planke, Mrs. Julius (Emelia Maria Vandemoortele)",female,31.0,1,0,345763,18.0,Without Cabin,S,On Deck,Vander Planke,With Family,Not Milf
+20,1,3,"Masselmani, Mrs. Fatima",female,,0,0,2649,7.225,Without Cabin,C,On Deck,Masselmani,Alone,Not Milf
+21,0,2,"Fynney, Mr. Joseph J",male,35.0,0,0,239865,26.0,Without Cabin,S,On Deck,Fynney,Alone,Not Milf
+22,1,2,"Beesley, Mr. Lawrence",male,34.0,0,0,248698,13.0,D56,S,In Cabin,Beesley,Alone,Not Milf
+23,1,3,"McGowan, Miss. Anna ""Annie""",female,15.0,0,0,330923,8.0292,Without Cabin,Q,On Deck,McGowan,Alone,Not Milf
+24,1,1,"Sloper, Mr. William Thompson",male,28.0,0,0,113788,35.5,A6,S,In Cabin,Sloper,Alone,Not Milf
+25,0,3,"Palsson, Miss. Torborg Danira",female,8.0,3,1,349909,21.075,Without Cabin,S,On Deck,Palsson,With Family,Not Milf
+26,1,3,"Asplund, Mrs. Carl Oscar (Selma Augusta Emilia Johansson)",female,38.0,1,5,347077,31.3875,Without Cabin,S,On Deck,Asplund,With Family,Milf
+27,0,3,"Emir, Mr. Farred Chehab",male,,0,0,2631,7.225,Without Cabin,C,On Deck,Emir,Alone,Not Milf
+28,0,1,"Fortune, Mr. Charles Alexander",male,19.0,3,2,19950,263.0,C23 C25 C27,S,In Cabin,Fortune,With Family,Not Milf
+29,1,3,"O'Dwyer, Miss. Ellen ""Nellie""",female,,0,0,330959,7.8792,Without Cabin,Q,On Deck,O'Dwyer,Alone,Not Milf
+30,0,3,"Todoroff, Mr. Lalio",male,,0,0,349216,7.8958,Without Cabin,S,On Deck,Todoroff,Alone,Not Milf
+31,0,1,"Uruchurtu, Don. Manuel E",male,40.0,0,0,PC 17601,27.7208,Without Cabin,C,On Deck,Uruchurtu,Alone,Not Milf
+32,1,1,"Spencer, Mrs. William Augustus (Marie Eugenie)",female,,1,0,PC 17569,146.5208,B78,C,In Cabin,Spencer,Alone,Not Milf
+33,1,3,"Glynn, Miss. Mary Agatha",female,,0,0,335677,7.75,Without Cabin,Q,On Deck,Glynn,Alone,Not Milf
+34,0,2,"Wheadon, Mr. Edward H",male,66.0,0,0,C.A. 24579,10.5,Without Cabin,S,On Deck,Wheadon,Alone,Not Milf
+35,0,1,"Meyer, Mr. Edgar Joseph",male,28.0,1,0,PC 17604,82.1708,Without Cabin,C,On Deck,Meyer,With Family,Not Milf
+36,0,1,"Holverson, Mr. Alexander Oskar",male,42.0,1,0,113789,52.0,Without Cabin,S,On Deck,Holverson,With Family,Not Milf
+37,1,3,"Mamee, Mr. Hanna",male,,0,0,2677,7.2292,Without Cabin,C,On Deck,Mamee,Alone,Not Milf
+38,0,3,"Cann, Mr. Ernest Charles",male,21.0,0,0,A./5. 2152,8.05,Without Cabin,S,On Deck,Cann,Alone,Not Milf
+39,0,3,"Vander Planke, Miss. Augusta Maria",female,18.0,2,0,345764,18.0,Without Cabin,S,On Deck,Vander Planke,With Family,Not Milf
+40,1,3,"Nicola-Yarred, Miss. Jamila",female,14.0,1,0,2651,11.2417,Without Cabin,C,On Deck,Nicola-Yarred,With Family,Not Milf
+41,0,3,"Ahlin, Mrs. Johan (Johanna Persdotter Larsson)",female,40.0,1,0,7546,9.475,Without Cabin,S,On Deck,Ahlin,Alone,Not Milf
+42,0,2,"Turpin, Mrs. William John Robert (Dorothy Ann Wonnacott)",female,27.0,1,0,11668,21.0,Without Cabin,S,On Deck,Turpin,With Family,Not Milf
+43,0,3,"Kraeff, Mr. Theodor",male,,0,0,349253,7.8958,Without Cabin,C,On Deck,Kraeff,Alone,Not Milf
+44,1,2,"Laroche, Miss. Simonne Marie Anne Andree",female,3.0,1,2,SC/Paris 2123,41.5792,Without Cabin,C,On Deck,Laroche,With Family,Not Milf
+45,1,3,"Devaney, Miss. Margaret Delia",female,19.0,0,0,330958,7.8792,Without Cabin,Q,On Deck,Devaney,Alone,Not Milf
+46,0,3,"Rogers, Mr. William John",male,,0,0,S.C./A.4. 23567,8.05,Without Cabin,S,On Deck,Rogers,Alone,Not Milf
+47,0,3,"Lennon, Mr. Denis",male,,1,0,370371,15.5,Without Cabin,Q,On Deck,Lennon,Alone,Not Milf
+48,1,3,"O'Driscoll, Miss. Bridget",female,,0,0,14311,7.75,Without Cabin,Q,On Deck,O'Driscoll,Alone,Not Milf
+49,0,3,"Samaan, Mr. Youssef",male,,2,0,2662,21.6792,Without Cabin,C,On Deck,Samaan,Alone,Not Milf
+50,0,3,"Arnold-Franchi, Mrs. Josef (Josefine Franchi)",female,18.0,1,0,349237,17.8,Without Cabin,S,On Deck,Arnold-Franchi,With Family,Not Milf
+51,0,3,"Panula, Master. Juha Niilo",male,7.0,4,1,3101295,39.6875,Without Cabin,S,On Deck,Panula,With Family,Not Milf
+52,0,3,"Nosworthy, Mr. Richard Cater",male,21.0,0,0,A/4. 39886,7.8,Without Cabin,S,On Deck,Nosworthy,Alone,Not Milf
+53,1,1,"Harper, Mrs. Henry Sleeper (Myna Haxtun)",female,49.0,1,0,PC 17572,76.7292,D33,C,In Cabin,Harper,With Family,Not Milf
+54,1,2,"Faunthorpe, Mrs. Lizzie (Elizabeth Anne Wilkinson)",female,29.0,1,0,2926,26.0,Without Cabin,S,On Deck,Faunthorpe,Alone,Not Milf
+55,0,1,"Ostby, Mr. Engelhart Cornelius",male,65.0,0,1,113509,61.9792,B30,C,In Cabin,Ostby,Alone,Not Milf
+56,1,1,"Woolner, Mr. Hugh",male,,0,0,19947,35.5,C52,S,In Cabin,Woolner,Alone,Not Milf
+57,1,2,"Rugg, Miss. Emily",female,21.0,0,0,C.A. 31026,10.5,Without Cabin,S,On Deck,Rugg,Alone,Not Milf
+58,0,3,"Novel, Mr. Mansouer",male,28.5,0,0,2697,7.2292,Without Cabin,C,On Deck,Novel,Alone,Not Milf
+59,1,2,"West, Miss. Constance Mirium",female,5.0,1,2,C.A. 34651,27.75,Without Cabin,S,On Deck,West,With Family,Not Milf
+60,0,3,"Goodwin, Master. William Frederick",male,11.0,5,2,CA 2144,46.9,Without Cabin,S,On Deck,Goodwin,With Family,Not Milf
+61,0,3,"Sirayanian, Mr. Orsen",male,22.0,0,0,2669,7.2292,Without Cabin,C,On Deck,Sirayanian,Alone,Not Milf
+62,1,1,"Icard, Miss. Amelie",female,38.0,0,0,113572,80.0,B28,,In Cabin,Icard,Alone,Not Milf
+63,0,1,"Harris, Mr. Henry Birkhardt",male,45.0,1,0,36973,83.475,C83,S,In Cabin,Harris,With Family,Not Milf
+64,0,3,"Skoog, Master. Harald",male,4.0,3,2,347088,27.9,Without Cabin,S,On Deck,Skoog,With Family,Not Milf
+65,0,1,"Stewart, Mr. Albert A",male,,0,0,PC 17605,27.7208,Without Cabin,C,On Deck,Stewart,Alone,Not Milf
+66,1,3,"Moubarek, Master. Gerios",male,,1,1,2661,15.2458,Without Cabin,C,On Deck,Moubarek,With Family,Not Milf
+67,1,2,"Nye, Mrs. (Elizabeth Ramell)",female,29.0,0,0,C.A. 29395,10.5,F33,S,In Cabin,Nye,Alone,Not Milf
+68,0,3,"Crease, Mr. Ernest James",male,19.0,0,0,S.P. 3464,8.1583,Without Cabin,S,On Deck,Crease,Alone,Not Milf
+69,1,3,"Andersson, Miss. Erna Alexandra",female,17.0,4,2,3101281,7.925,Without Cabin,S,On Deck,Andersson,With Family,Not Milf
+70,0,3,"Kink, Mr. Vincenz",male,26.0,2,0,315151,8.6625,Without Cabin,S,On Deck,Kink,Alone,Not Milf
+71,0,2,"Jenkin, Mr. Stephen Curnow",male,32.0,0,0,C.A. 33111,10.5,Without Cabin,S,On Deck,Jenkin,Alone,Not Milf
+72,0,3,"Goodwin, Miss. Lillian Amy",female,16.0,5,2,CA 2144,46.9,Without Cabin,S,On Deck,Goodwin,With Family,Not Milf
+73,0,2,"Hood, Mr. Ambrose Jr",male,21.0,0,0,S.O.C. 14879,73.5,Without Cabin,S,On Deck,Hood,Alone,Not Milf
+74,0,3,"Chronopoulos, Mr. Apostolos",male,26.0,1,0,2680,14.4542,Without Cabin,C,On Deck,Chronopoulos,Alone,Not Milf
+75,1,3,"Bing, Mr. Lee",male,32.0,0,0,1601,56.4958,Without Cabin,S,On Deck,Bing,Alone,Not Milf
+76,0,3,"Moen, Mr. Sigurd Hansen",male,25.0,0,0,348123,7.65,F G73,S,In Cabin,Moen,Alone,Not Milf
+77,0,3,"Staneff, Mr. Ivan",male,,0,0,349208,7.8958,Without Cabin,S,On Deck,Staneff,Alone,Not Milf
+78,0,3,"Moutal, Mr. Rahamin Haim",male,,0,0,374746,8.05,Without Cabin,S,On Deck,Moutal,Alone,Not Milf
+79,1,2,"Caldwell, Master. Alden Gates",male,0.83,0,2,248738,29.0,Without Cabin,S,On Deck,Caldwell,With Family,Not Milf
+80,1,3,"Dowdell, Miss. Elizabeth",female,30.0,0,0,364516,12.475,Without Cabin,S,On Deck,Dowdell,Alone,Not Milf
+81,0,3,"Waelens, Mr. Achille",male,22.0,0,0,345767,9.0,Without Cabin,S,On Deck,Waelens,Alone,Not Milf
+82,1,3,"Sheerlinck, Mr. Jan Baptist",male,29.0,0,0,345779,9.5,Without Cabin,S,On Deck,Sheerlinck,Alone,Not Milf
+83,1,3,"McDermott, Miss. Brigdet Delia",female,,0,0,330932,7.7875,Without Cabin,Q,On Deck,McDermott,Alone,Not Milf
+84,0,1,"Carrau, Mr. Francisco M",male,28.0,0,0,113059,47.1,Without Cabin,S,On Deck,Carrau,Alone,Not Milf
+85,1,2,"Ilett, Miss. Bertha",female,17.0,0,0,SO/C 14885,10.5,Without Cabin,S,On Deck,Ilett,Alone,Not Milf
+86,1,3,"Backstrom, Mrs. Karl Alfred (Maria Mathilda Gustafsson)",female,33.0,3,0,3101278,15.85,Without Cabin,S,On Deck,Backstrom,With Family,Not Milf
+87,0,3,"Ford, Mr. William Neal",male,16.0,1,3,W./C. 6608,34.375,Without Cabin,S,On Deck,Ford,With Family,Not Milf
+88,0,3,"Slocovski, Mr. Selman Francis",male,,0,0,SOTON/OQ 392086,8.05,Without Cabin,S,On Deck,Slocovski,Alone,Not Milf
+89,1,1,"Fortune, Miss. Mabel Helen",female,23.0,3,2,19950,263.0,C23 C25 C27,S,In Cabin,Fortune,With Family,Not Milf
+90,0,3,"Celotti, Mr. Francesco",male,24.0,0,0,343275,8.05,Without Cabin,S,On Deck,Celotti,Alone,Not Milf
+91,0,3,"Christmann, Mr. Emil",male,29.0,0,0,343276,8.05,Without Cabin,S,On Deck,Christmann,Alone,Not Milf
+92,0,3,"Andreasson, Mr. Paul Edvin",male,20.0,0,0,347466,7.8542,Without Cabin,S,On Deck,Andreasson,Alone,Not Milf
+93,0,1,"Chaffee, Mr. Herbert Fuller",male,46.0,1,0,W.E.P. 5734,61.175,E31,S,In Cabin,Chaffee,Alone,Not Milf
+94,0,3,"Dean, Mr. Bertram Frank",male,26.0,1,2,C.A. 2315,20.575,Without Cabin,S,On Deck,Dean,With Family,Not Milf
+95,0,3,"Coxon, Mr. Daniel",male,59.0,0,0,364500,7.25,Without Cabin,S,On Deck,Coxon,Alone,Not Milf
+96,0,3,"Shorney, Mr. Charles Joseph",male,,0,0,374910,8.05,Without Cabin,S,On Deck,Shorney,Alone,Not Milf
+97,0,1,"Goldschmidt, Mr. George B",male,71.0,0,0,PC 17754,34.6542,A5,C,In Cabin,Goldschmidt,Alone,Not Milf
+98,1,1,"Greenfield, Mr. William Bertram",male,23.0,0,1,PC 17759,63.3583,D10 D12,C,In Cabin,Greenfield,Alone,Not Milf
+99,1,2,"Doling, Mrs. John T (Ada Julia Bone)",female,34.0,0,1,231919,23.0,Without Cabin,S,On Deck,Doling,With Family,Milf
+100,0,2,"Kantor, Mr. Sinai",male,34.0,1,0,244367,26.0,Without Cabin,S,On Deck,Kantor,With Family,Not Milf
+101,0,3,"Petranec, Miss. Matilda",female,28.0,0,0,349245,7.8958,Without Cabin,S,On Deck,Petranec,Alone,Not Milf
+102,0,3,"Petroff, Mr. Pastcho (""Pentcho"")",male,,0,0,349215,7.8958,Without Cabin,S,On Deck,Petroff,With Family,Not Milf
+103,0,1,"White, Mr. Richard Frasar",male,21.0,0,1,35281,77.2875,D26,S,In Cabin,White,With Family,Not Milf
+104,0,3,"Johansson, Mr. Gustaf Joel",male,33.0,0,0,7540,8.6542,Without Cabin,S,On Deck,Johansson,With Family,Not Milf
+105,0,3,"Gustafsson, Mr. Anders Vilhelm",male,37.0,2,0,3101276,7.925,Without Cabin,S,On Deck,Gustafsson,With Family,Not Milf
+106,0,3,"Mionoff, Mr. Stoytcho",male,28.0,0,0,349207,7.8958,Without Cabin,S,On Deck,Mionoff,Alone,Not Milf
+107,1,3,"Salkjelsvik, Miss. Anna Kristine",female,21.0,0,0,343120,7.65,Without Cabin,S,On Deck,Salkjelsvik,Alone,Not Milf
+108,1,3,"Moss, Mr. Albert Johan",male,,0,0,312991,7.775,Without Cabin,S,On Deck,Moss,Alone,Not Milf
+109,0,3,"Rekic, Mr. Tido",male,38.0,0,0,349249,7.8958,Without Cabin,S,On Deck,Rekic,Alone,Not Milf
+110,1,3,"Moran, Miss. Bertha",female,,1,0,371110,24.15,Without Cabin,Q,On Deck,Moran,With Family,Not Milf
+111,0,1,"Porter, Mr. Walter Chamberlain",male,47.0,0,0,110465,52.0,C110,S,In Cabin,Porter,Alone,Not Milf
+112,0,3,"Zabour, Miss. Hileni",female,14.5,1,0,2665,14.4542,Without Cabin,C,On Deck,Zabour,With Family,Not Milf
+113,0,3,"Barton, Mr. David John",male,22.0,0,0,324669,8.05,Without Cabin,S,On Deck,Barton,Alone,Not Milf
+114,0,3,"Jussila, Miss. Katriina",female,20.0,1,0,4136,9.825,Without Cabin,S,On Deck,Jussila,With Family,Not Milf
+115,0,3,"Attalah, Miss. Malake",female,17.0,0,0,2627,14.4583,Without Cabin,C,On Deck,Attalah,With Family,Not Milf
+116,0,3,"Pekoniemi, Mr. Edvard",male,21.0,0,0,STON/O 2. 3101294,7.925,Without Cabin,S,On Deck,Pekoniemi,Alone,Not Milf
+117,0,3,"Connors, Mr. Patrick",male,70.5,0,0,370369,7.75,Without Cabin,Q,On Deck,Connors,Alone,Not Milf
+118,0,2,"Turpin, Mr. William John Robert",male,29.0,1,0,11668,21.0,Without Cabin,S,On Deck,Turpin,With Family,Not Milf
+119,0,1,"Baxter, Mr. Quigg Edmond",male,24.0,0,1,PC 17558,247.5208,B58 B60,C,In Cabin,Baxter,With Family,Not Milf
+120,0,3,"Andersson, Miss. Ellis Anna Maria",female,2.0,4,2,347082,31.275,Without Cabin,S,On Deck,Andersson,With Family,Not Milf
+121,0,2,"Hickman, Mr. Stanley George",male,21.0,2,0,S.O.C. 14879,73.5,Without Cabin,S,On Deck,Hickman,With Family,Not Milf
+122,0,3,"Moore, Mr. Leonard Charles",male,,0,0,A4. 54510,8.05,Without Cabin,S,On Deck,Moore,Alone,Not Milf
+123,0,2,"Nasser, Mr. Nicholas",male,32.5,1,0,237736,30.0708,Without Cabin,C,On Deck,Nasser,With Family,Not Milf
+124,1,2,"Webber, Miss. Susan",female,32.5,0,0,27267,13.0,E101,S,In Cabin,Webber,With Family,Not Milf
+125,0,1,"White, Mr. Percival Wayland",male,54.0,0,1,35281,77.2875,D26,S,In Cabin,White,With Family,Not Milf
+126,1,3,"Nicola-Yarred, Master. Elias",male,12.0,1,0,2651,11.2417,Without Cabin,C,On Deck,Nicola-Yarred,With Family,Not Milf
+127,0,3,"McMahon, Mr. Martin",male,,0,0,370372,7.75,Without Cabin,Q,On Deck,McMahon,Alone,Not Milf
+128,1,3,"Madsen, Mr. Fridtjof Arne",male,24.0,0,0,C 17369,7.1417,Without Cabin,S,On Deck,Madsen,Alone,Not Milf
+129,1,3,"Peter, Miss. Anna",female,,1,1,2668,22.3583,F E69,C,In Cabin,Peter,With Family,Not Milf
+130,0,3,"Ekstrom, Mr. Johan",male,45.0,0,0,347061,6.975,Without Cabin,S,On Deck,Ekstrom,Alone,Not Milf
+131,0,3,"Drazenoic, Mr. Jozef",male,33.0,0,0,349241,7.8958,Without Cabin,C,On Deck,Drazenoic,Alone,Not Milf
+132,0,3,"Coelho, Mr. Domingos Fernandeo",male,20.0,0,0,SOTON/O.Q. 3101307,7.05,Without Cabin,S,On Deck,Coelho,Alone,Not Milf
+133,0,3,"Robins, Mrs. Alexander A (Grace Charity Laury)",female,47.0,1,0,A/5. 3337,14.5,Without Cabin,S,On Deck,Robins,Alone,Not Milf
+134,1,2,"Weisz, Mrs. Leopold (Mathilde Francoise Pede)",female,29.0,1,0,228414,26.0,Without Cabin,S,On Deck,Weisz,Alone,Not Milf
+135,0,2,"Sobey, Mr. Samuel James Hayden",male,25.0,0,0,C.A. 29178,13.0,Without Cabin,S,On Deck,Sobey,Alone,Not Milf
+136,0,2,"Richard, Mr. Emile",male,23.0,0,0,SC/PARIS 2133,15.0458,Without Cabin,C,On Deck,Richard,Alone,Not Milf
+137,1,1,"Newsom, Miss. Helen Monypeny",female,19.0,0,2,11752,26.2833,D47,S,In Cabin,Newsom,Alone,Not Milf
+138,0,1,"Futrelle, Mr. Jacques Heath",male,37.0,1,0,113803,53.1,C123,S,In Cabin,Futrelle,With Family,Not Milf
+139,0,3,"Osen, Mr. Olaf Elon",male,16.0,0,0,7534,9.2167,Without Cabin,S,On Deck,Osen,Alone,Not Milf
+140,0,1,"Giglio, Mr. Victor",male,24.0,0,0,PC 17593,79.2,B86,C,In Cabin,Giglio,Alone,Not Milf
+141,0,3,"Boulos, Mrs. Joseph (Sultana)",female,,0,2,2678,15.2458,Without Cabin,C,On Deck,Boulos,With Family,Not Milf
+142,1,3,"Nysten, Miss. Anna Sofia",female,22.0,0,0,347081,7.75,Without Cabin,S,On Deck,Nysten,Alone,Not Milf
+143,1,3,"Hakkarainen, Mrs. Pekka Pietari (Elin Matilda Dolck)",female,24.0,1,0,STON/O2. 3101279,15.85,Without Cabin,S,On Deck,Hakkarainen,With Family,Not Milf
+144,0,3,"Burke, Mr. Jeremiah",male,19.0,0,0,365222,6.75,Without Cabin,Q,On Deck,Burke,Alone,Not Milf
+145,0,2,"Andrew, Mr. Edgardo Samuel",male,18.0,0,0,231945,11.5,Without Cabin,S,On Deck,Andrew,Alone,Not Milf
+146,0,2,"Nicholls, Mr. Joseph Charles",male,19.0,1,1,C.A. 33112,36.75,Without Cabin,S,On Deck,Nicholls,Alone,Not Milf
+147,1,3,"Andersson, Mr. August Edvard (""Wennerstrom"")",male,27.0,0,0,350043,7.7958,Without Cabin,S,On Deck,Andersson,With Family,Not Milf
+148,0,3,"Ford, Miss. Robina Maggie ""Ruby""",female,9.0,2,2,W./C. 6608,34.375,Without Cabin,S,On Deck,Ford,With Family,Not Milf
+149,0,2,"Navratil, Mr. Michel (""Louis M Hoffman"")",male,36.5,0,2,230080,26.0,F2,S,In Cabin,Navratil,With Family,Not Milf
+150,0,2,"Byles, Rev. Thomas Roussel Davids",male,42.0,0,0,244310,13.0,Without Cabin,S,On Deck,Byles,Alone,Not Milf
+151,0,2,"Bateman, Rev. Robert James",male,51.0,0,0,S.O.P. 1166,12.525,Without Cabin,S,On Deck,Bateman,Alone,Not Milf
+152,1,1,"Pears, Mrs. Thomas (Edith Wearne)",female,22.0,1,0,113776,66.6,C2,S,In Cabin,Pears,With Family,Not Milf
+153,0,3,"Meo, Mr. Alfonzo",male,55.5,0,0,A.5. 11206,8.05,Without Cabin,S,On Deck,Meo,Alone,Not Milf
+154,0,3,"van Billiard, Mr. Austin Blyler",male,40.5,0,2,A/5. 851,14.5,Without Cabin,S,On Deck,van Billiard,Alone,Not Milf
+155,0,3,"Olsen, Mr. Ole Martin",male,,0,0,Fa 265302,7.3125,Without Cabin,S,On Deck,Olsen,With Family,Not Milf
+156,0,1,"Williams, Mr. Charles Duane",male,51.0,0,1,PC 17597,61.3792,Without Cabin,C,On Deck,Williams,With Family,Not Milf
+157,1,3,"Gilnagh, Miss. Katherine ""Katie""",female,16.0,0,0,35851,7.7333,Without Cabin,Q,On Deck,Gilnagh,Alone,Not Milf
+158,0,3,"Corn, Mr. Harry",male,30.0,0,0,SOTON/OQ 392090,8.05,Without Cabin,S,On Deck,Corn,Alone,Not Milf
+159,0,3,"Smiljanic, Mr. Mile",male,,0,0,315037,8.6625,Without Cabin,S,On Deck,Smiljanic,Alone,Not Milf
+160,0,3,"Sage, Master. Thomas Henry",male,,8,2,CA. 2343,69.55,Without Cabin,S,On Deck,Sage,With Family,Not Milf
+161,0,3,"Cribb, Mr. John Hatfield",male,44.0,0,1,371362,16.1,Without Cabin,S,On Deck,Cribb,Alone,Not Milf
+162,1,2,"Watt, Mrs. James (Elizabeth ""Bessie"" Inglis Milne)",female,40.0,0,0,C.A. 33595,15.75,Without Cabin,S,On Deck,Watt,Alone,Not Milf
+163,0,3,"Bengtsson, Mr. John Viktor",male,26.0,0,0,347068,7.775,Without Cabin,S,On Deck,Bengtsson,Alone,Not Milf
+164,0,3,"Calic, Mr. Jovo",male,17.0,0,0,315093,8.6625,Without Cabin,S,On Deck,Calic,With Family,Not Milf
+165,0,3,"Panula, Master. Eino Viljami",male,1.0,4,1,3101295,39.6875,Without Cabin,S,On Deck,Panula,With Family,Not Milf
+166,1,3,"Goldsmith, Master. Frank John William ""Frankie""",male,9.0,0,2,363291,20.525,Without Cabin,S,On Deck,Goldsmith,With Family,Not Milf
+167,1,1,"Chibnall, Mrs. (Edith Martha Bowerman)",female,,0,1,113505,55.0,E33,S,In Cabin,Chibnall,Alone,Not Milf
+168,0,3,"Skoog, Mrs. William (Anna Bernhardina Karlsson)",female,45.0,1,4,347088,27.9,Without Cabin,S,On Deck,Skoog,With Family,Milf
+169,0,1,"Baumann, Mr. John D",male,,0,0,PC 17318,25.925,Without Cabin,S,On Deck,Baumann,Alone,Not Milf
+170,0,3,"Ling, Mr. Lee",male,28.0,0,0,1601,56.4958,Without Cabin,S,On Deck,Ling,Alone,Not Milf
+171,0,1,"Van der hoef, Mr. Wyckoff",male,61.0,0,0,111240,33.5,B19,S,In Cabin,Van der hoef,Alone,Not Milf
+172,0,3,"Rice, Master. Arthur",male,4.0,4,1,382652,29.125,Without Cabin,Q,On Deck,Rice,With Family,Not Milf
+173,1,3,"Johnson, Miss. Eleanor Ileen",female,1.0,1,1,347742,11.1333,Without Cabin,S,On Deck,Johnson,With Family,Not Milf
+174,0,3,"Sivola, Mr. Antti Wilhelm",male,21.0,0,0,STON/O 2. 3101280,7.925,Without Cabin,S,On Deck,Sivola,Alone,Not Milf
+175,0,1,"Smith, Mr. James Clinch",male,56.0,0,0,17764,30.6958,A7,C,In Cabin,Smith,With Family,Not Milf
+176,0,3,"Klasen, Mr. Klas Albin",male,18.0,1,1,350404,7.8542,Without Cabin,S,On Deck,Klasen,Alone,Not Milf
+177,0,3,"Lefebre, Master. Henry Forbes",male,,3,1,4133,25.4667,Without Cabin,S,On Deck,Lefebre,With Family,Not Milf
+178,0,1,"Isham, Miss. Ann Elizabeth",female,50.0,0,0,PC 17595,28.7125,C49,C,In Cabin,Isham,Alone,Not Milf
+179,0,2,"Hale, Mr. Reginald",male,30.0,0,0,250653,13.0,Without Cabin,S,On Deck,Hale,Alone,Not Milf
+180,0,3,"Leonard, Mr. Lionel",male,36.0,0,0,LINE,0.0,Without Cabin,S,On Deck,Leonard,Alone,Not Milf
+181,0,3,"Sage, Miss. Constance Gladys",female,,8,2,CA. 2343,69.55,Without Cabin,S,On Deck,Sage,With Family,Not Milf
+182,0,2,"Pernot, Mr. Rene",male,,0,0,SC/PARIS 2131,15.05,Without Cabin,C,On Deck,Pernot,Alone,Not Milf
+183,0,3,"Asplund, Master. Clarence Gustaf Hugo",male,9.0,4,2,347077,31.3875,Without Cabin,S,On Deck,Asplund,With Family,Not Milf
+184,1,2,"Becker, Master. Richard F",male,1.0,2,1,230136,39.0,F4,S,In Cabin,Becker,With Family,Not Milf
+185,1,3,"Kink-Heilmann, Miss. Luise Gretchen",female,4.0,0,2,315153,22.025,Without Cabin,S,On Deck,Kink-Heilmann,Alone,Not Milf
+186,0,1,"Rood, Mr. Hugh Roscoe",male,,0,0,113767,50.0,A32,S,In Cabin,Rood,Alone,Not Milf
+187,1,3,"O'Brien, Mrs. Thomas (Johanna ""Hannah"" Godfrey)",female,,1,0,370365,15.5,Without Cabin,Q,On Deck,O'Brien,With Family,Not Milf
+188,1,1,"Romaine, Mr. Charles Hallace (""Mr C Rolmane"")",male,45.0,0,0,111428,26.55,Without Cabin,S,On Deck,Romaine,Alone,Not Milf
+189,0,3,"Bourke, Mr. John",male,40.0,1,1,364849,15.5,Without Cabin,Q,On Deck,Bourke,With Family,Not Milf
+190,0,3,"Turcin, Mr. Stjepan",male,36.0,0,0,349247,7.8958,Without Cabin,S,On Deck,Turcin,Alone,Not Milf
+191,1,2,"Pinsky, Mrs. (Rosa)",female,32.0,0,0,234604,13.0,Without Cabin,S,On Deck,Pinsky,Alone,Not Milf
+192,0,2,"Carbines, Mr. William",male,19.0,0,0,28424,13.0,Without Cabin,S,On Deck,Carbines,Alone,Not Milf
+193,1,3,"Andersen-Jensen, Miss. Carla Christine Nielsine",female,19.0,1,0,350046,7.8542,Without Cabin,S,On Deck,Andersen-Jensen,Alone,Not Milf
+194,1,2,"Navratil, Master. Michel M",male,3.0,1,1,230080,26.0,F2,S,In Cabin,Navratil,With Family,Not Milf
+195,1,1,"Brown, Mrs. James Joseph (Margaret Tobin)",female,44.0,0,0,PC 17610,27.7208,B4,C,In Cabin,Brown,With Family,Not Milf
+196,1,1,"Lurette, Miss. Elise",female,58.0,0,0,PC 17569,146.5208,B80,C,In Cabin,Lurette,Alone,Not Milf
+197,0,3,"Mernagh, Mr. Robert",male,,0,0,368703,7.75,Without Cabin,Q,On Deck,Mernagh,Alone,Not Milf
+198,0,3,"Olsen, Mr. Karl Siegwart Andreas",male,42.0,0,1,4579,8.4042,Without Cabin,S,On Deck,Olsen,With Family,Not Milf
+199,1,3,"Madigan, Miss. Margaret ""Maggie""",female,,0,0,370370,7.75,Without Cabin,Q,On Deck,Madigan,Alone,Not Milf
+200,0,2,"Yrois, Miss. Henriette (""Mrs Harbeck"")",female,24.0,0,0,248747,13.0,Without Cabin,S,On Deck,Yrois,Alone,Not Milf
+201,0,3,"Vande Walle, Mr. Nestor Cyriel",male,28.0,0,0,345770,9.5,Without Cabin,S,On Deck,Vande Walle,Alone,Not Milf
+202,0,3,"Sage, Mr. Frederick",male,,8,2,CA. 2343,69.55,Without Cabin,S,On Deck,Sage,With Family,Not Milf
+203,0,3,"Johanson, Mr. Jakob Alfred",male,34.0,0,0,3101264,6.4958,Without Cabin,S,On Deck,Johanson,Alone,Not Milf
+204,0,3,"Youseff, Mr. Gerious",male,45.5,0,0,2628,7.225,Without Cabin,C,On Deck,Youseff,Alone,Not Milf
+205,1,3,"Cohen, Mr. Gurshon ""Gus""",male,18.0,0,0,A/5 3540,8.05,Without Cabin,S,On Deck,Cohen,Alone,Not Milf
+206,0,3,"Strom, Miss. Telma Matilda",female,2.0,0,1,347054,10.4625,G6,S,In Cabin,Strom,With Family,Not Milf
+207,0,3,"Backstrom, Mr. Karl Alfred",male,32.0,1,0,3101278,15.85,Without Cabin,S,On Deck,Backstrom,With Family,Not Milf
+208,1,3,"Albimona, Mr. Nassef Cassem",male,26.0,0,0,2699,18.7875,Without Cabin,C,On Deck,Albimona,Alone,Not Milf
+209,1,3,"Carr, Miss. Helen ""Ellen""",female,16.0,0,0,367231,7.75,Without Cabin,Q,On Deck,Carr,Alone,Not Milf
+210,1,1,"Blank, Mr. Henry",male,40.0,0,0,112277,31.0,A31,C,In Cabin,Blank,Alone,Not Milf
+211,0,3,"Ali, Mr. Ahmed",male,24.0,0,0,SOTON/O.Q. 3101311,7.05,Without Cabin,S,On Deck,Ali,With Family,Not Milf
+212,1,2,"Cameron, Miss. Clear Annie",female,35.0,0,0,F.C.C. 13528,21.0,Without Cabin,S,On Deck,Cameron,Alone,Not Milf
+213,0,3,"Perkin, Mr. John Henry",male,22.0,0,0,A/5 21174,7.25,Without Cabin,S,On Deck,Perkin,Alone,Not Milf
+214,0,2,"Givard, Mr. Hans Kristensen",male,30.0,0,0,250646,13.0,Without Cabin,S,On Deck,Givard,Alone,Not Milf
+215,0,3,"Kiernan, Mr. Philip",male,,1,0,367229,7.75,Without Cabin,Q,On Deck,Kiernan,Alone,Not Milf
+216,1,1,"Newell, Miss. Madeleine",female,31.0,1,0,35273,113.275,D36,C,In Cabin,Newell,With Family,Not Milf
+217,1,3,"Honkanen, Miss. Eliina",female,27.0,0,0,STON/O2. 3101283,7.925,Without Cabin,S,On Deck,Honkanen,Alone,Not Milf
+218,0,2,"Jacobsohn, Mr. Sidney Samuel",male,42.0,1,0,243847,27.0,Without Cabin,S,On Deck,Jacobsohn,With Family,Not Milf
+219,1,1,"Bazzani, Miss. Albina",female,32.0,0,0,11813,76.2917,D15,C,In Cabin,Bazzani,Alone,Not Milf
+220,0,2,"Harris, Mr. Walter",male,30.0,0,0,W/C 14208,10.5,Without Cabin,S,On Deck,Harris,With Family,Not Milf
+221,1,3,"Sunderland, Mr. Victor Francis",male,16.0,0,0,SOTON/OQ 392089,8.05,Without Cabin,S,On Deck,Sunderland,Alone,Not Milf
+222,0,2,"Bracken, Mr. James H",male,27.0,0,0,220367,13.0,Without Cabin,S,On Deck,Bracken,Alone,Not Milf
+223,0,3,"Green, Mr. George Henry",male,51.0,0,0,21440,8.05,Without Cabin,S,On Deck,Green,Alone,Not Milf
+224,0,3,"Nenkoff, Mr. Christo",male,,0,0,349234,7.8958,Without Cabin,S,On Deck,Nenkoff,Alone,Not Milf
+225,1,1,"Hoyt, Mr. Frederick Maxfield",male,38.0,1,0,19943,90.0,C93,S,In Cabin,Hoyt,With Family,Not Milf
+226,0,3,"Berglund, Mr. Karl Ivar Sven",male,22.0,0,0,PP 4348,9.35,Without Cabin,S,On Deck,Berglund,Alone,Not Milf
+227,1,2,"Mellors, Mr. William John",male,19.0,0,0,SW/PP 751,10.5,Without Cabin,S,On Deck,Mellors,Alone,Not Milf
+228,0,3,"Lovell, Mr. John Hall (""Henry"")",male,20.5,0,0,A/5 21173,7.25,Without Cabin,S,On Deck,Lovell,Alone,Not Milf
+229,0,2,"Fahlstrom, Mr. Arne Jonas",male,18.0,0,0,236171,13.0,Without Cabin,S,On Deck,Fahlstrom,Alone,Not Milf
+230,0,3,"Lefebre, Miss. Mathilde",female,,3,1,4133,25.4667,Without Cabin,S,On Deck,Lefebre,With Family,Not Milf
+231,1,1,"Harris, Mrs. Henry Birkhardt (Irene Wallach)",female,35.0,1,0,36973,83.475,C83,S,In Cabin,Harris,With Family,Not Milf
+232,0,3,"Larsson, Mr. Bengt Edvin",male,29.0,0,0,347067,7.775,Without Cabin,S,On Deck,Larsson,With Family,Not Milf
+233,0,2,"Sjostedt, Mr. Ernst Adolf",male,59.0,0,0,237442,13.5,Without Cabin,S,On Deck,Sjostedt,Alone,Not Milf
+234,1,3,"Asplund, Miss. Lillian Gertrud",female,5.0,4,2,347077,31.3875,Without Cabin,S,On Deck,Asplund,With Family,Not Milf
+235,0,2,"Leyson, Mr. Robert William Norman",male,24.0,0,0,C.A. 29566,10.5,Without Cabin,S,On Deck,Leyson,Alone,Not Milf
+236,0,3,"Harknett, Miss. Alice Phoebe",female,,0,0,W./C. 6609,7.55,Without Cabin,S,On Deck,Harknett,Alone,Not Milf
+237,0,2,"Hold, Mr. Stephen",male,44.0,1,0,26707,26.0,Without Cabin,S,On Deck,Hold,Alone,Not Milf
+238,1,2,"Collyer, Miss. Marjorie ""Lottie""",female,8.0,0,2,C.A. 31921,26.25,Without Cabin,S,On Deck,Collyer,With Family,Not Milf
+239,0,2,"Pengelly, Mr. Frederick William",male,19.0,0,0,28665,10.5,Without Cabin,S,On Deck,Pengelly,Alone,Not Milf
+240,0,2,"Hunt, Mr. George Henry",male,33.0,0,0,SCO/W 1585,12.275,Without Cabin,S,On Deck,Hunt,Alone,Not Milf
+241,0,3,"Zabour, Miss. Thamine",female,,1,0,2665,14.4542,Without Cabin,C,On Deck,Zabour,With Family,Not Milf
+242,1,3,"Murphy, Miss. Katherine ""Kate""",female,,1,0,367230,15.5,Without Cabin,Q,On Deck,Murphy,With Family,Not Milf
+243,0,2,"Coleridge, Mr. Reginald Charles",male,29.0,0,0,W./C. 14263,10.5,Without Cabin,S,On Deck,Coleridge,Alone,Not Milf
+244,0,3,"Maenpaa, Mr. Matti Alexanteri",male,22.0,0,0,STON/O 2. 3101275,7.125,Without Cabin,S,On Deck,Maenpaa,Alone,Not Milf
+245,0,3,"Attalah, Mr. Sleiman",male,30.0,0,0,2694,7.225,Without Cabin,C,On Deck,Attalah,With Family,Not Milf
+246,0,1,"Minahan, Dr. William Edward",male,44.0,2,0,19928,90.0,C78,Q,In Cabin,Minahan,With Family,Not Milf
+247,0,3,"Lindahl, Miss. Agda Thorilda Viktoria",female,25.0,0,0,347071,7.775,Without Cabin,S,On Deck,Lindahl,Alone,Not Milf
+248,1,2,"Hamalainen, Mrs. William (Anna)",female,24.0,0,2,250649,14.5,Without Cabin,S,On Deck,Hamalainen,With Family,Not Milf
+249,1,1,"Beckwith, Mr. Richard Leonard",male,37.0,1,1,11751,52.5542,D35,S,In Cabin,Beckwith,With Family,Not Milf
+250,0,2,"Carter, Rev. Ernest Courtenay",male,54.0,1,0,244252,26.0,Without Cabin,S,On Deck,Carter,With Family,Not Milf
+251,0,3,"Reed, Mr. James George",male,,0,0,362316,7.25,Without Cabin,S,On Deck,Reed,Alone,Not Milf
+252,0,3,"Strom, Mrs. Wilhelm (Elna Matilda Persson)",female,29.0,1,1,347054,10.4625,G6,S,In Cabin,Strom,With Family,Not Milf
+253,0,1,"Stead, Mr. William Thomas",male,62.0,0,0,113514,26.55,C87,S,In Cabin,Stead,Alone,Not Milf
+254,0,3,"Lobb, Mr. William Arthur",male,30.0,1,0,A/5. 3336,16.1,Without Cabin,S,On Deck,Lobb,With Family,Not Milf
+255,0,3,"Rosblom, Mrs. Viktor (Helena Wilhelmina)",female,41.0,0,2,370129,20.2125,Without Cabin,S,On Deck,Rosblom,With Family,Milf
+256,1,3,"Touma, Mrs. Darwis (Hanne Youssef Razi)",female,29.0,0,2,2650,15.2458,Without Cabin,C,On Deck,Touma,Alone,Not Milf
+257,1,1,"Thorne, Mrs. Gertrude Maybelle",female,,0,0,PC 17585,79.2,Without Cabin,C,On Deck,Thorne,Alone,Not Milf
+258,1,1,"Cherry, Miss. Gladys",female,30.0,0,0,110152,86.5,B77,S,In Cabin,Cherry,Alone,Not Milf
+259,1,1,"Ward, Miss. Anna",female,35.0,0,0,PC 17755,512.3292,Without Cabin,C,On Deck,Ward,Alone,Not Milf
+260,1,2,"Parrish, Mrs. (Lutie Davis)",female,50.0,0,1,230433,26.0,Without Cabin,S,On Deck,Parrish,Alone,Milf
+261,0,3,"Smith, Mr. Thomas",male,,0,0,384461,7.75,Without Cabin,Q,On Deck,Smith,With Family,Not Milf
+262,1,3,"Asplund, Master. Edvin Rojj Felix",male,3.0,4,2,347077,31.3875,Without Cabin,S,On Deck,Asplund,With Family,Not Milf
+263,0,1,"Taussig, Mr. Emil",male,52.0,1,1,110413,79.65,E67,S,In Cabin,Taussig,With Family,Not Milf
+264,0,1,"Harrison, Mr. William",male,40.0,0,0,112059,0.0,B94,S,In Cabin,Harrison,Alone,Not Milf
+265,0,3,"Henry, Miss. Delia",female,,0,0,382649,7.75,Without Cabin,Q,On Deck,Henry,Alone,Not Milf
+266,0,2,"Reeves, Mr. David",male,36.0,0,0,C.A. 17248,10.5,Without Cabin,S,On Deck,Reeves,Alone,Not Milf
+267,0,3,"Panula, Mr. Ernesti Arvid",male,16.0,4,1,3101295,39.6875,Without Cabin,S,On Deck,Panula,With Family,Not Milf
+268,1,3,"Persson, Mr. Ernst Ulrik",male,25.0,1,0,347083,7.775,Without Cabin,S,On Deck,Persson,Alone,Not Milf
+269,1,1,"Graham, Mrs. William Thompson (Edith Junkins)",female,58.0,0,1,PC 17582,153.4625,C125,S,In Cabin,Graham,With Family,Milf
+270,1,1,"Bissette, Miss. Amelia",female,35.0,0,0,PC 17760,135.6333,C99,S,In Cabin,Bissette,Alone,Not Milf
+271,0,1,"Cairns, Mr. Alexander",male,,0,0,113798,31.0,Without Cabin,S,On Deck,Cairns,Alone,Not Milf
+272,1,3,"Tornquist, Mr. William Henry",male,25.0,0,0,LINE,0.0,Without Cabin,S,On Deck,Tornquist,Alone,Not Milf
+273,1,2,"Mellinger, Mrs. (Elizabeth Anne Maidment)",female,41.0,0,1,250644,19.5,Without Cabin,S,On Deck,Mellinger,With Family,Milf
+274,0,1,"Natsch, Mr. Charles H",male,37.0,0,1,PC 17596,29.7,C118,C,In Cabin,Natsch,Alone,Not Milf
+275,1,3,"Healy, Miss. Hanora ""Nora""",female,,0,0,370375,7.75,Without Cabin,Q,On Deck,Healy,Alone,Not Milf
+276,1,1,"Andrews, Miss. Kornelia Theodosia",female,63.0,1,0,13502,77.9583,D7,S,In Cabin,Andrews,With Family,Not Milf
+277,0,3,"Lindblom, Miss. Augusta Charlotta",female,45.0,0,0,347073,7.75,Without Cabin,S,On Deck,Lindblom,Alone,Not Milf
+278,0,2,"Parkes, Mr. Francis ""Frank""",male,,0,0,239853,0.0,Without Cabin,S,On Deck,Parkes,Alone,Not Milf
+279,0,3,"Rice, Master. Eric",male,7.0,4,1,382652,29.125,Without Cabin,Q,On Deck,Rice,With Family,Not Milf
+280,1,3,"Abbott, Mrs. Stanton (Rosa Hunt)",female,35.0,1,1,C.A. 2673,20.25,Without Cabin,S,On Deck,Abbott,With Family,Milf
+281,0,3,"Duane, Mr. Frank",male,65.0,0,0,336439,7.75,Without Cabin,Q,On Deck,Duane,Alone,Not Milf
+282,0,3,"Olsson, Mr. Nils Johan Goransson",male,28.0,0,0,347464,7.8542,Without Cabin,S,On Deck,Olsson,With Family,Not Milf
+283,0,3,"de Pelsmaeker, Mr. Alfons",male,16.0,0,0,345778,9.5,Without Cabin,S,On Deck,de Pelsmaeker,Alone,Not Milf
+284,1,3,"Dorking, Mr. Edward Arthur",male,19.0,0,0,A/5. 10482,8.05,Without Cabin,S,On Deck,Dorking,Alone,Not Milf
+285,0,1,"Smith, Mr. Richard William",male,,0,0,113056,26.0,A19,S,In Cabin,Smith,With Family,Not Milf
+286,0,3,"Stankovic, Mr. Ivan",male,33.0,0,0,349239,8.6625,Without Cabin,C,On Deck,Stankovic,Alone,Not Milf
+287,1,3,"de Mulder, Mr. Theodore",male,30.0,0,0,345774,9.5,Without Cabin,S,On Deck,de Mulder,Alone,Not Milf
+288,0,3,"Naidenoff, Mr. Penko",male,22.0,0,0,349206,7.8958,Without Cabin,S,On Deck,Naidenoff,Alone,Not Milf
+289,1,2,"Hosono, Mr. Masabumi",male,42.0,0,0,237798,13.0,Without Cabin,S,On Deck,Hosono,Alone,Not Milf
+290,1,3,"Connolly, Miss. Kate",female,22.0,0,0,370373,7.75,Without Cabin,Q,On Deck,Connolly,Alone,Not Milf
+291,1,1,"Barber, Miss. Ellen ""Nellie""",female,26.0,0,0,19877,78.85,Without Cabin,S,On Deck,Barber,Alone,Not Milf
+292,1,1,"Bishop, Mrs. Dickinson H (Helen Walton)",female,19.0,1,0,11967,91.0792,B49,C,In Cabin,Bishop,With Family,Not Milf
+293,0,2,"Levy, Mr. Rene Jacques",male,36.0,0,0,SC/Paris 2163,12.875,D,C,In Cabin,Levy,Alone,Not Milf
+294,0,3,"Haas, Miss. Aloisia",female,24.0,0,0,349236,8.85,Without Cabin,S,On Deck,Haas,Alone,Not Milf
+295,0,3,"Mineff, Mr. Ivan",male,24.0,0,0,349233,7.8958,Without Cabin,S,On Deck,Mineff,Alone,Not Milf
+296,0,1,"Lewy, Mr. Ervin G",male,,0,0,PC 17612,27.7208,Without Cabin,C,On Deck,Lewy,Alone,Not Milf
+297,0,3,"Hanna, Mr. Mansour",male,23.5,0,0,2693,7.2292,Without Cabin,C,On Deck,Hanna,Alone,Not Milf
+298,0,1,"Allison, Miss. Helen Loraine",female,2.0,1,2,113781,151.55,C22 C26,S,In Cabin,Allison,With Family,Not Milf
+299,1,1,"Saalfeld, Mr. Adolphe",male,,0,0,19988,30.5,C106,S,In Cabin,Saalfeld,Alone,Not Milf
+300,1,1,"Baxter, Mrs. James (Helene DeLaudeniere Chaput)",female,50.0,0,1,PC 17558,247.5208,B58 B60,C,In Cabin,Baxter,With Family,Milf
+301,1,3,"Kelly, Miss. Anna Katherine ""Annie Kate""",female,,0,0,9234,7.75,Without Cabin,Q,On Deck,Kelly,With Family,Not Milf
+302,1,3,"McCoy, Mr. Bernard",male,,2,0,367226,23.25,Without Cabin,Q,On Deck,McCoy,With Family,Not Milf
+303,0,3,"Johnson, Mr. William Cahoone Jr",male,19.0,0,0,LINE,0.0,Without Cabin,S,On Deck,Johnson,With Family,Not Milf
+304,1,2,"Keane, Miss. Nora A",female,,0,0,226593,12.35,E101,Q,In Cabin,Keane,With Family,Not Milf
+305,0,3,"Williams, Mr. Howard Hugh ""Harry""",male,,0,0,A/5 2466,8.05,Without Cabin,S,On Deck,Williams,With Family,Not Milf
+306,1,1,"Allison, Master. Hudson Trevor",male,0.92,1,2,113781,151.55,C22 C26,S,In Cabin,Allison,With Family,Not Milf
+307,1,1,"Fleming, Miss. Margaret",female,,0,0,17421,110.8833,Without Cabin,C,On Deck,Fleming,Alone,Not Milf
+308,1,1,"Penasco y Castellana, Mrs. Victor de Satode (Maria Josefa Perez de Soto y Vallejo)",female,17.0,1,0,PC 17758,108.9,C65,C,In Cabin,Penasco y Castellana,With Family,Not Milf
+309,0,2,"Abelson, Mr. Samuel",male,30.0,1,0,P/PP 3381,24.0,Without Cabin,C,On Deck,Abelson,With Family,Not Milf
+310,1,1,"Francatelli, Miss. Laura Mabel",female,30.0,0,0,PC 17485,56.9292,E36,C,In Cabin,Francatelli,Alone,Not Milf
+311,1,1,"Hays, Miss. Margaret Bechstein",female,24.0,0,0,11767,83.1583,C54,C,In Cabin,Hays,With Family,Not Milf
+312,1,1,"Ryerson, Miss. Emily Borie",female,18.0,2,2,PC 17608,262.375,B57 B59 B63 B66,C,In Cabin,Ryerson,With Family,Not Milf
+313,0,2,"Lahtinen, Mrs. William (Anna Sylfven)",female,26.0,1,1,250651,26.0,Without Cabin,S,On Deck,Lahtinen,Alone,Not Milf
+314,0,3,"Hendekovic, Mr. Ignjac",male,28.0,0,0,349243,7.8958,Without Cabin,S,On Deck,Hendekovic,Alone,Not Milf
+315,0,2,"Hart, Mr. Benjamin",male,43.0,1,1,F.C.C. 13529,26.25,Without Cabin,S,On Deck,Hart,With Family,Not Milf
+316,1,3,"Nilsson, Miss. Helmina Josefina",female,26.0,0,0,347470,7.8542,Without Cabin,S,On Deck,Nilsson,Alone,Not Milf
+317,1,2,"Kantor, Mrs. Sinai (Miriam Sternin)",female,24.0,1,0,244367,26.0,Without Cabin,S,On Deck,Kantor,With Family,Not Milf
+318,0,2,"Moraweck, Dr. Ernest",male,54.0,0,0,29011,14.0,Without Cabin,S,On Deck,Moraweck,Alone,Not Milf
+319,1,1,"Wick, Miss. Mary Natalie",female,31.0,0,2,36928,164.8667,C7,S,In Cabin,Wick,With Family,Milf
+320,1,1,"Spedden, Mrs. Frederic Oakley (Margaretta Corning Stone)",female,40.0,1,1,16966,134.5,E34,C,In Cabin,Spedden,Alone,Milf
+321,0,3,"Dennis, Mr. Samuel",male,22.0,0,0,A/5 21172,7.25,Without Cabin,S,On Deck,Dennis,Alone,Not Milf
+322,0,3,"Danoff, Mr. Yoto",male,27.0,0,0,349219,7.8958,Without Cabin,S,On Deck,Danoff,Alone,Not Milf
+323,1,2,"Slayter, Miss. Hilda Mary",female,30.0,0,0,234818,12.35,Without Cabin,Q,On Deck,Slayter,Alone,Not Milf
+324,1,2,"Caldwell, Mrs. Albert Francis (Sylvia Mae Harbaugh)",female,22.0,1,1,248738,29.0,Without Cabin,S,On Deck,Caldwell,With Family,Not Milf
+325,0,3,"Sage, Mr. George John Jr",male,,8,2,CA. 2343,69.55,Without Cabin,S,On Deck,Sage,With Family,Not Milf
+326,1,1,"Young, Miss. Marie Grice",female,36.0,0,0,PC 17760,135.6333,C32,C,In Cabin,Young,Alone,Not Milf
+327,0,3,"Nysveen, Mr. Johan Hansen",male,61.0,0,0,345364,6.2375,Without Cabin,S,On Deck,Nysveen,Alone,Not Milf
+328,1,2,"Ball, Mrs. (Ada E Hall)",female,36.0,0,0,28551,13.0,D,S,In Cabin,Ball,Alone,Not Milf
+329,1,3,"Goldsmith, Mrs. Frank John (Emily Alice Brown)",female,31.0,1,1,363291,20.525,Without Cabin,S,On Deck,Goldsmith,With Family,Milf
+330,1,1,"Hippach, Miss. Jean Gertrude",female,16.0,0,1,111361,57.9792,B18,C,In Cabin,Hippach,With Family,Not Milf
+331,1,3,"McCoy, Miss. Agnes",female,,2,0,367226,23.25,Without Cabin,Q,On Deck,McCoy,With Family,Not Milf
+332,0,1,"Partner, Mr. Austen",male,45.5,0,0,113043,28.5,C124,S,In Cabin,Partner,Alone,Not Milf
+333,0,1,"Graham, Mr. George Edward",male,38.0,0,1,PC 17582,153.4625,C91,S,In Cabin,Graham,With Family,Not Milf
+334,0,3,"Vander Planke, Mr. Leo Edmondus",male,16.0,2,0,345764,18.0,Without Cabin,S,On Deck,Vander Planke,With Family,Not Milf
+335,1,1,"Frauenthal, Mrs. Henry William (Clara Heinsheimer)",female,,1,0,PC 17611,133.65,Without Cabin,S,On Deck,Frauenthal,With Family,Not Milf
+336,0,3,"Denkoff, Mr. Mitto",male,,0,0,349225,7.8958,Without Cabin,S,On Deck,Denkoff,Alone,Not Milf
+337,0,1,"Pears, Mr. Thomas Clinton",male,29.0,1,0,113776,66.6,C2,S,In Cabin,Pears,With Family,Not Milf
+338,1,1,"Burns, Miss. Elizabeth Margaret",female,41.0,0,0,16966,134.5,E40,C,In Cabin,Burns,Alone,Not Milf
+339,1,3,"Dahl, Mr. Karl Edwart",male,45.0,0,0,7598,8.05,Without Cabin,S,On Deck,Dahl,Alone,Not Milf
+340,0,1,"Blackwell, Mr. Stephen Weart",male,45.0,0,0,113784,35.5,T,S,In Cabin,Blackwell,Alone,Not Milf
+341,1,2,"Navratil, Master. Edmond Roger",male,2.0,1,1,230080,26.0,F2,S,In Cabin,Navratil,With Family,Not Milf
+342,1,1,"Fortune, Miss. Alice Elizabeth",female,24.0,3,2,19950,263.0,C23 C25 C27,S,In Cabin,Fortune,With Family,Not Milf
+343,0,2,"Collander, Mr. Erik Gustaf",male,28.0,0,0,248740,13.0,Without Cabin,S,On Deck,Collander,Alone,Not Milf
+344,0,2,"Sedgwick, Mr. Charles Frederick Waddington",male,25.0,0,0,244361,13.0,Without Cabin,S,On Deck,Sedgwick,Alone,Not Milf
+345,0,2,"Fox, Mr. Stanley Hubert",male,36.0,0,0,229236,13.0,Without Cabin,S,On Deck,Fox,Alone,Not Milf
+346,1,2,"Brown, Miss. Amelia ""Mildred""",female,24.0,0,0,248733,13.0,F33,S,In Cabin,Brown,With Family,Not Milf
+347,1,2,"Smith, Miss. Marion Elsie",female,40.0,0,0,31418,13.0,Without Cabin,S,On Deck,Smith,With Family,Not Milf
+348,1,3,"Davison, Mrs. Thomas Henry (Mary E Finck)",female,,1,0,386525,16.1,Without Cabin,S,On Deck,Davison,Alone,Not Milf
+349,1,3,"Coutts, Master. William Loch ""William""",male,3.0,1,1,C.A. 37671,15.9,Without Cabin,S,On Deck,Coutts,With Family,Not Milf
+350,0,3,"Dimic, Mr. Jovan",male,42.0,0,0,315088,8.6625,Without Cabin,S,On Deck,Dimic,Alone,Not Milf
+351,0,3,"Odahl, Mr. Nils Martin",male,23.0,0,0,7267,9.225,Without Cabin,S,On Deck,Odahl,Alone,Not Milf
+352,0,1,"Williams-Lambert, Mr. Fletcher Fellows",male,,0,0,113510,35.0,C128,S,In Cabin,Williams-Lambert,Alone,Not Milf
+353,0,3,"Elias, Mr. Tannous",male,15.0,1,1,2695,7.2292,Without Cabin,C,On Deck,Elias,With Family,Not Milf
+354,0,3,"Arnold-Franchi, Mr. Josef",male,25.0,1,0,349237,17.8,Without Cabin,S,On Deck,Arnold-Franchi,With Family,Not Milf
+355,0,3,"Yousif, Mr. Wazli",male,,0,0,2647,7.225,Without Cabin,C,On Deck,Yousif,Alone,Not Milf
+356,0,3,"Vanden Steen, Mr. Leo Peter",male,28.0,0,0,345783,9.5,Without Cabin,S,On Deck,Vanden Steen,Alone,Not Milf
+357,1,1,"Bowerman, Miss. Elsie Edith",female,22.0,0,1,113505,55.0,E33,S,In Cabin,Bowerman,Alone,Not Milf
+358,0,2,"Funk, Miss. Annie Clemmer",female,38.0,0,0,237671,13.0,Without Cabin,S,On Deck,Funk,Alone,Not Milf
+359,1,3,"McGovern, Miss. Mary",female,,0,0,330931,7.8792,Without Cabin,Q,On Deck,McGovern,Alone,Not Milf
+360,1,3,"Mockler, Miss. Helen Mary ""Ellie""",female,,0,0,330980,7.8792,Without Cabin,Q,On Deck,Mockler,Alone,Not Milf
+361,0,3,"Skoog, Mr. Wilhelm",male,40.0,1,4,347088,27.9,Without Cabin,S,On Deck,Skoog,With Family,Not Milf
+362,0,2,"del Carlo, Mr. Sebastiano",male,29.0,1,0,SC/PARIS 2167,27.7208,Without Cabin,C,On Deck,del Carlo,Alone,Not Milf
+363,0,3,"Barbara, Mrs. (Catherine David)",female,45.0,0,1,2691,14.4542,Without Cabin,C,On Deck,Barbara,With Family,Milf
+364,0,3,"Asim, Mr. Adola",male,35.0,0,0,SOTON/O.Q. 3101310,7.05,Without Cabin,S,On Deck,Asim,Alone,Not Milf
+365,0,3,"O'Brien, Mr. Thomas",male,,1,0,370365,15.5,Without Cabin,Q,On Deck,O'Brien,With Family,Not Milf
+366,0,3,"Adahl, Mr. Mauritz Nils Martin",male,30.0,0,0,C 7076,7.25,Without Cabin,S,On Deck,Adahl,Alone,Not Milf
+367,1,1,"Warren, Mrs. Frank Manley (Anna Sophia Atkinson)",female,60.0,1,0,110813,75.25,D37,C,In Cabin,Warren,Alone,Not Milf
+368,1,3,"Moussa, Mrs. (Mantoura Boulos)",female,,0,0,2626,7.2292,Without Cabin,C,On Deck,Moussa,Alone,Not Milf
+369,1,3,"Jermyn, Miss. Annie",female,,0,0,14313,7.75,Without Cabin,Q,On Deck,Jermyn,Alone,Not Milf
+370,1,1,"Aubart, Mme. Leontine Pauline",female,24.0,0,0,PC 17477,69.3,B35,C,In Cabin,Aubart,Alone,Not Milf
+371,1,1,"Harder, Mr. George Achilles",male,25.0,1,0,11765,55.4417,E50,C,In Cabin,Harder,Alone,Not Milf
+372,0,3,"Wiklund, Mr. Jakob Alfred",male,18.0,1,0,3101267,6.4958,Without Cabin,S,On Deck,Wiklund,Alone,Not Milf
+373,0,3,"Beavan, Mr. William Thomas",male,19.0,0,0,323951,8.05,Without Cabin,S,On Deck,Beavan,Alone,Not Milf
+374,0,1,"Ringhini, Mr. Sante",male,22.0,0,0,PC 17760,135.6333,Without Cabin,C,On Deck,Ringhini,Alone,Not Milf
+375,0,3,"Palsson, Miss. Stina Viola",female,3.0,3,1,349909,21.075,Without Cabin,S,On Deck,Palsson,With Family,Not Milf
+376,1,1,"Meyer, Mrs. Edgar Joseph (Leila Saks)",female,,1,0,PC 17604,82.1708,Without Cabin,C,On Deck,Meyer,With Family,Not Milf
+377,1,3,"Landergren, Miss. Aurora Adelia",female,22.0,0,0,C 7077,7.25,Without Cabin,S,On Deck,Landergren,Alone,Not Milf
+378,0,1,"Widener, Mr. Harry Elkins",male,27.0,0,2,113503,211.5,C82,C,In Cabin,Widener,Alone,Not Milf
+379,0,3,"Betros, Mr. Tannous",male,20.0,0,0,2648,4.0125,Without Cabin,C,On Deck,Betros,Alone,Not Milf
+380,0,3,"Gustafsson, Mr. Karl Gideon",male,19.0,0,0,347069,7.775,Without Cabin,S,On Deck,Gustafsson,With Family,Not Milf
+381,1,1,"Bidois, Miss. Rosalie",female,42.0,0,0,PC 17757,227.525,Without Cabin,C,On Deck,Bidois,Alone,Not Milf
+382,1,3,"Nakid, Miss. Maria (""Mary"")",female,1.0,0,2,2653,15.7417,Without Cabin,C,On Deck,Nakid,With Family,Not Milf
+383,0,3,"Tikkanen, Mr. Juho",male,32.0,0,0,STON/O 2. 3101293,7.925,Without Cabin,S,On Deck,Tikkanen,Alone,Not Milf
+384,1,1,"Holverson, Mrs. Alexander Oskar (Mary Aline Towner)",female,35.0,1,0,113789,52.0,Without Cabin,S,On Deck,Holverson,With Family,Not Milf
+385,0,3,"Plotcharsky, Mr. Vasil",male,,0,0,349227,7.8958,Without Cabin,S,On Deck,Plotcharsky,Alone,Not Milf
+386,0,2,"Davies, Mr. Charles Henry",male,18.0,0,0,S.O.C. 14879,73.5,Without Cabin,S,On Deck,Davies,With Family,Not Milf
+387,0,3,"Goodwin, Master. Sidney Leonard",male,1.0,5,2,CA 2144,46.9,Without Cabin,S,On Deck,Goodwin,With Family,Not Milf
+388,1,2,"Buss, Miss. Kate",female,36.0,0,0,27849,13.0,Without Cabin,S,On Deck,Buss,Alone,Not Milf
+389,0,3,"Sadlier, Mr. Matthew",male,,0,0,367655,7.7292,Without Cabin,Q,On Deck,Sadlier,Alone,Not Milf
+390,1,2,"Lehmann, Miss. Bertha",female,17.0,0,0,SC 1748,12.0,Without Cabin,C,On Deck,Lehmann,Alone,Not Milf
+391,1,1,"Carter, Mr. William Ernest",male,36.0,1,2,113760,120.0,B96 B98,S,In Cabin,Carter,With Family,Not Milf
+392,1,3,"Jansson, Mr. Carl Olof",male,21.0,0,0,350034,7.7958,Without Cabin,S,On Deck,Jansson,Alone,Not Milf
+393,0,3,"Gustafsson, Mr. Johan Birger",male,28.0,2,0,3101277,7.925,Without Cabin,S,On Deck,Gustafsson,With Family,Not Milf
+394,1,1,"Newell, Miss. Marjorie",female,23.0,1,0,35273,113.275,D36,C,In Cabin,Newell,With Family,Not Milf
+395,1,3,"Sandstrom, Mrs. Hjalmar (Agnes Charlotta Bengtsson)",female,24.0,0,2,PP 9549,16.7,G6,S,In Cabin,Sandstrom,With Family,Not Milf
+396,0,3,"Johansson, Mr. Erik",male,22.0,0,0,350052,7.7958,Without Cabin,S,On Deck,Johansson,With Family,Not Milf
+397,0,3,"Olsson, Miss. Elina",female,31.0,0,0,350407,7.8542,Without Cabin,S,On Deck,Olsson,With Family,Not Milf
+398,0,2,"McKane, Mr. Peter David",male,46.0,0,0,28403,26.0,Without Cabin,S,On Deck,McKane,Alone,Not Milf
+399,0,2,"Pain, Dr. Alfred",male,23.0,0,0,244278,10.5,Without Cabin,S,On Deck,Pain,Alone,Not Milf
+400,1,2,"Trout, Mrs. William H (Jessie L)",female,28.0,0,0,240929,12.65,Without Cabin,S,On Deck,Trout,Alone,Not Milf
+401,1,3,"Niskanen, Mr. Juha",male,39.0,0,0,STON/O 2. 3101289,7.925,Without Cabin,S,On Deck,Niskanen,Alone,Not Milf
+402,0,3,"Adams, Mr. John",male,26.0,0,0,341826,8.05,Without Cabin,S,On Deck,Adams,Alone,Not Milf
+403,0,3,"Jussila, Miss. Mari Aina",female,21.0,1,0,4137,9.825,Without Cabin,S,On Deck,Jussila,With Family,Not Milf
+404,0,3,"Hakkarainen, Mr. Pekka Pietari",male,28.0,1,0,STON/O2. 3101279,15.85,Without Cabin,S,On Deck,Hakkarainen,With Family,Not Milf
+405,0,3,"Oreskovic, Miss. Marija",female,20.0,0,0,315096,8.6625,Without Cabin,S,On Deck,Oreskovic,With Family,Not Milf
+406,0,2,"Gale, Mr. Shadrach",male,34.0,1,0,28664,21.0,Without Cabin,S,On Deck,Gale,Alone,Not Milf
+407,0,3,"Widegren, Mr. Carl/Charles Peter",male,51.0,0,0,347064,7.75,Without Cabin,S,On Deck,Widegren,Alone,Not Milf
+408,1,2,"Richards, Master. William Rowe",male,3.0,1,1,29106,18.75,Without Cabin,S,On Deck,Richards,With Family,Not Milf
+409,0,3,"Birkeland, Mr. Hans Martin Monsen",male,21.0,0,0,312992,7.775,Without Cabin,S,On Deck,Birkeland,Alone,Not Milf
+410,0,3,"Lefebre, Miss. Ida",female,,3,1,4133,25.4667,Without Cabin,S,On Deck,Lefebre,With Family,Not Milf
+411,0,3,"Sdycoff, Mr. Todor",male,,0,0,349222,7.8958,Without Cabin,S,On Deck,Sdycoff,Alone,Not Milf
+412,0,3,"Hart, Mr. Henry",male,,0,0,394140,6.8583,Without Cabin,Q,On Deck,Hart,With Family,Not Milf
+413,1,1,"Minahan, Miss. Daisy E",female,33.0,1,0,19928,90.0,C78,Q,In Cabin,Minahan,With Family,Not Milf
+414,0,2,"Cunningham, Mr. Alfred Fleming",male,,0,0,239853,0.0,Without Cabin,S,On Deck,Cunningham,Alone,Not Milf
+415,1,3,"Sundman, Mr. Johan Julian",male,44.0,0,0,STON/O 2. 3101269,7.925,Without Cabin,S,On Deck,Sundman,Alone,Not Milf
+416,0,3,"Meek, Mrs. Thomas (Annie Louise Rowley)",female,,0,0,343095,8.05,Without Cabin,S,On Deck,Meek,Alone,Not Milf
+417,1,2,"Drew, Mrs. James Vivian (Lulu Thorne Christian)",female,34.0,1,1,28220,32.5,Without Cabin,S,On Deck,Drew,Alone,Milf
+418,1,2,"Silven, Miss. Lyyli Karoliina",female,18.0,0,2,250652,13.0,Without Cabin,S,On Deck,Silven,Alone,Not Milf
+419,0,2,"Matthews, Mr. William John",male,30.0,0,0,28228,13.0,Without Cabin,S,On Deck,Matthews,Alone,Not Milf
+420,0,3,"Van Impe, Miss. Catharina",female,10.0,0,2,345773,24.15,Without Cabin,S,On Deck,Van Impe,With Family,Not Milf
+421,0,3,"Gheorgheff, Mr. Stanio",male,,0,0,349254,7.8958,Without Cabin,C,On Deck,Gheorgheff,Alone,Not Milf
+422,0,3,"Charters, Mr. David",male,21.0,0,0,A/5. 13032,7.7333,Without Cabin,Q,On Deck,Charters,Alone,Not Milf
+423,0,3,"Zimmerman, Mr. Leo",male,29.0,0,0,315082,7.875,Without Cabin,S,On Deck,Zimmerman,Alone,Not Milf
+424,0,3,"Danbom, Mrs. Ernst Gilbert (Anna Sigrid Maria Brogren)",female,28.0,1,1,347080,14.4,Without Cabin,S,On Deck,Danbom,With Family,Not Milf
+425,0,3,"Rosblom, Mr. Viktor Richard",male,18.0,1,1,370129,20.2125,Without Cabin,S,On Deck,Rosblom,With Family,Not Milf
+426,0,3,"Wiseman, Mr. Phillippe",male,,0,0,A/4. 34244,7.25,Without Cabin,S,On Deck,Wiseman,Alone,Not Milf
+427,1,2,"Clarke, Mrs. Charles V (Ada Maria Winfield)",female,28.0,1,0,2003,26.0,Without Cabin,S,On Deck,Clarke,Alone,Not Milf
+428,1,2,"Phillips, Miss. Kate Florence (""Mrs Kate Louise Phillips Marshall"")",female,19.0,0,0,250655,26.0,Without Cabin,S,On Deck,Phillips,Alone,Not Milf
+429,0,3,"Flynn, Mr. James",male,,0,0,364851,7.75,Without Cabin,Q,On Deck,Flynn,With Family,Not Milf
+430,1,3,"Pickard, Mr. Berk (Berk Trembisky)",male,32.0,0,0,SOTON/O.Q. 392078,8.05,E10,S,In Cabin,Pickard,Alone,Not Milf
+431,1,1,"Bjornstrom-Steffansson, Mr. Mauritz Hakan",male,28.0,0,0,110564,26.55,C52,S,In Cabin,Bjornstrom-Steffansson,Alone,Not Milf
+432,1,3,"Thorneycroft, Mrs. Percival (Florence Kate White)",female,,1,0,376564,16.1,Without Cabin,S,On Deck,Thorneycroft,With Family,Not Milf
+433,1,2,"Louch, Mrs. Charles Alexander (Alice Adelaide Slow)",female,42.0,1,0,SC/AH 3085,26.0,Without Cabin,S,On Deck,Louch,Alone,Not Milf
+434,0,3,"Kallio, Mr. Nikolai Erland",male,17.0,0,0,STON/O 2. 3101274,7.125,Without Cabin,S,On Deck,Kallio,Alone,Not Milf
+435,0,1,"Silvey, Mr. William Baird",male,50.0,1,0,13507,55.9,E44,S,In Cabin,Silvey,With Family,Not Milf
+436,1,1,"Carter, Miss. Lucile Polk",female,14.0,1,2,113760,120.0,B96 B98,S,In Cabin,Carter,With Family,Not Milf
+437,0,3,"Ford, Miss. Doolina Margaret ""Daisy""",female,21.0,2,2,W./C. 6608,34.375,Without Cabin,S,On Deck,Ford,With Family,Not Milf
+438,1,2,"Richards, Mrs. Sidney (Emily Hocking)",female,24.0,2,3,29106,18.75,Without Cabin,S,On Deck,Richards,With Family,Not Milf
+439,0,1,"Fortune, Mr. Mark",male,64.0,1,4,19950,263.0,C23 C25 C27,S,In Cabin,Fortune,With Family,Not Milf
+440,0,2,"Kvillner, Mr. Johan Henrik Johannesson",male,31.0,0,0,C.A. 18723,10.5,Without Cabin,S,On Deck,Kvillner,Alone,Not Milf
+441,1,2,"Hart, Mrs. Benjamin (Esther Ada Bloomfield)",female,45.0,1,1,F.C.C. 13529,26.25,Without Cabin,S,On Deck,Hart,With Family,Milf
+442,0,3,"Hampe, Mr. Leon",male,20.0,0,0,345769,9.5,Without Cabin,S,On Deck,Hampe,Alone,Not Milf
+443,0,3,"Petterson, Mr. Johan Emil",male,25.0,1,0,347076,7.775,Without Cabin,S,On Deck,Petterson,Alone,Not Milf
+444,1,2,"Reynaldo, Ms. Encarnacion",female,28.0,0,0,230434,13.0,Without Cabin,S,On Deck,Reynaldo,Alone,Not Milf
+445,1,3,"Johannesen-Bratthammer, Mr. Bernt",male,,0,0,65306,8.1125,Without Cabin,S,On Deck,Johannesen-Bratthammer,Alone,Not Milf
+446,1,1,"Dodge, Master. Washington",male,4.0,0,2,33638,81.8583,A34,S,In Cabin,Dodge,Alone,Not Milf
+447,1,2,"Mellinger, Miss. Madeleine Violet",female,13.0,0,1,250644,19.5,Without Cabin,S,On Deck,Mellinger,With Family,Not Milf
+448,1,1,"Seward, Mr. Frederic Kimber",male,34.0,0,0,113794,26.55,Without Cabin,S,On Deck,Seward,Alone,Not Milf
+449,1,3,"Baclini, Miss. Marie Catherine",female,5.0,2,1,2666,19.2583,Without Cabin,C,On Deck,Baclini,With Family,Not Milf
+450,1,1,"Peuchen, Major. Arthur Godfrey",male,52.0,0,0,113786,30.5,C104,S,In Cabin,Peuchen,Alone,Not Milf
+451,0,2,"West, Mr. Edwy Arthur",male,36.0,1,2,C.A. 34651,27.75,Without Cabin,S,On Deck,West,With Family,Not Milf
+452,0,3,"Hagland, Mr. Ingvald Olai Olsen",male,,1,0,65303,19.9667,Without Cabin,S,On Deck,Hagland,With Family,Not Milf
+453,0,1,"Foreman, Mr. Benjamin Laventall",male,30.0,0,0,113051,27.75,C111,C,In Cabin,Foreman,Alone,Not Milf
+454,1,1,"Goldenberg, Mr. Samuel L",male,49.0,1,0,17453,89.1042,C92,C,In Cabin,Goldenberg,With Family,Not Milf
+455,0,3,"Peduzzi, Mr. Joseph",male,,0,0,A/5 2817,8.05,Without Cabin,S,On Deck,Peduzzi,Alone,Not Milf
+456,1,3,"Jalsevac, Mr. Ivan",male,29.0,0,0,349240,7.8958,Without Cabin,C,On Deck,Jalsevac,Alone,Not Milf
+457,0,1,"Millet, Mr. Francis Davis",male,65.0,0,0,13509,26.55,E38,S,In Cabin,Millet,Alone,Not Milf
+458,1,1,"Kenyon, Mrs. Frederick R (Marion)",female,,1,0,17464,51.8625,D21,S,In Cabin,Kenyon,Alone,Not Milf
+459,1,2,"Toomey, Miss. Ellen",female,50.0,0,0,F.C.C. 13531,10.5,Without Cabin,S,On Deck,Toomey,Alone,Not Milf
+460,0,3,"O'Connor, Mr. Maurice",male,,0,0,371060,7.75,Without Cabin,Q,On Deck,O'Connor,Alone,Not Milf
+461,1,1,"Anderson, Mr. Harry",male,48.0,0,0,19952,26.55,E12,S,In Cabin,Anderson,Alone,Not Milf
+462,0,3,"Morley, Mr. William",male,34.0,0,0,364506,8.05,Without Cabin,S,On Deck,Morley,With Family,Not Milf
+463,0,1,"Gee, Mr. Arthur H",male,47.0,0,0,111320,38.5,E63,S,In Cabin,Gee,Alone,Not Milf
+464,0,2,"Milling, Mr. Jacob Christian",male,48.0,0,0,234360,13.0,Without Cabin,S,On Deck,Milling,Alone,Not Milf
+465,0,3,"Maisner, Mr. Simon",male,,0,0,A/S 2816,8.05,Without Cabin,S,On Deck,Maisner,Alone,Not Milf
+466,0,3,"Goncalves, Mr. Manuel Estanslas",male,38.0,0,0,SOTON/O.Q. 3101306,7.05,Without Cabin,S,On Deck,Goncalves,Alone,Not Milf
+467,0,2,"Campbell, Mr. William",male,,0,0,239853,0.0,Without Cabin,S,On Deck,Campbell,Alone,Not Milf
+468,0,1,"Smart, Mr. John Montgomery",male,56.0,0,0,113792,26.55,Without Cabin,S,On Deck,Smart,Alone,Not Milf
+469,0,3,"Scanlan, Mr. James",male,,0,0,36209,7.725,Without Cabin,Q,On Deck,Scanlan,Alone,Not Milf
+470,1,3,"Baclini, Miss. Helene Barbara",female,0.75,2,1,2666,19.2583,Without Cabin,C,On Deck,Baclini,With Family,Not Milf
+471,0,3,"Keefe, Mr. Arthur",male,,0,0,323592,7.25,Without Cabin,S,On Deck,Keefe,Alone,Not Milf
+472,0,3,"Cacic, Mr. Luka",male,38.0,0,0,315089,8.6625,Without Cabin,S,On Deck,Cacic,With Family,Not Milf
+473,1,2,"West, Mrs. Edwy Arthur (Ada Mary Worth)",female,33.0,1,2,C.A. 34651,27.75,Without Cabin,S,On Deck,West,With Family,Milf
+474,1,2,"Jerwan, Mrs. Amin S (Marie Marthe Thuillard)",female,23.0,0,0,SC/AH Basle 541,13.7917,D,C,In Cabin,Jerwan,Alone,Not Milf
+475,0,3,"Strandberg, Miss. Ida Sofia",female,22.0,0,0,7553,9.8375,Without Cabin,S,On Deck,Strandberg,Alone,Not Milf
+476,0,1,"Clifford, Mr. George Quincy",male,,0,0,110465,52.0,A14,S,In Cabin,Clifford,Alone,Not Milf
+477,0,2,"Renouf, Mr. Peter Henry",male,34.0,1,0,31027,21.0,Without Cabin,S,On Deck,Renouf,With Family,Not Milf
+478,0,3,"Braund, Mr. Lewis Richard",male,29.0,1,0,3460,7.0458,Without Cabin,S,On Deck,Braund,With Family,Not Milf
+479,0,3,"Karlsson, Mr. Nils August",male,22.0,0,0,350060,7.5208,Without Cabin,S,On Deck,Karlsson,Alone,Not Milf
+480,1,3,"Hirvonen, Miss. Hildur E",female,2.0,0,1,3101298,12.2875,Without Cabin,S,On Deck,Hirvonen,Alone,Not Milf
+481,0,3,"Goodwin, Master. Harold Victor",male,9.0,5,2,CA 2144,46.9,Without Cabin,S,On Deck,Goodwin,With Family,Not Milf
+482,0,2,"Frost, Mr. Anthony Wood ""Archie""",male,,0,0,239854,0.0,Without Cabin,S,On Deck,Frost,Alone,Not Milf
+483,0,3,"Rouse, Mr. Richard Henry",male,50.0,0,0,A/5 3594,8.05,Without Cabin,S,On Deck,Rouse,Alone,Not Milf
+484,1,3,"Turkula, Mrs. (Hedwig)",female,63.0,0,0,4134,9.5875,Without Cabin,S,On Deck,Turkula,Alone,Not Milf
+485,1,1,"Bishop, Mr. Dickinson H",male,25.0,1,0,11967,91.0792,B49,C,In Cabin,Bishop,With Family,Not Milf
+486,0,3,"Lefebre, Miss. Jeannie",female,,3,1,4133,25.4667,Without Cabin,S,On Deck,Lefebre,With Family,Not Milf
+487,1,1,"Hoyt, Mrs. Frederick Maxfield (Jane Anne Forby)",female,35.0,1,0,19943,90.0,C93,S,In Cabin,Hoyt,With Family,Not Milf
+488,0,1,"Kent, Mr. Edward Austin",male,58.0,0,0,11771,29.7,B37,C,In Cabin,Kent,Alone,Not Milf
+489,0,3,"Somerton, Mr. Francis William",male,30.0,0,0,A.5. 18509,8.05,Without Cabin,S,On Deck,Somerton,Alone,Not Milf
+490,1,3,"Coutts, Master. Eden Leslie ""Neville""",male,9.0,1,1,C.A. 37671,15.9,Without Cabin,S,On Deck,Coutts,With Family,Not Milf
+491,0,3,"Hagland, Mr. Konrad Mathias Reiersen",male,,1,0,65304,19.9667,Without Cabin,S,On Deck,Hagland,With Family,Not Milf
+492,0,3,"Windelov, Mr. Einar",male,21.0,0,0,SOTON/OQ 3101317,7.25,Without Cabin,S,On Deck,Windelov,Alone,Not Milf
+493,0,1,"Molson, Mr. Harry Markland",male,55.0,0,0,113787,30.5,C30,S,In Cabin,Molson,Alone,Not Milf
+494,0,1,"Artagaveytia, Mr. Ramon",male,71.0,0,0,PC 17609,49.5042,Without Cabin,C,On Deck,Artagaveytia,Alone,Not Milf
+495,0,3,"Stanley, Mr. Edward Roland",male,21.0,0,0,A/4 45380,8.05,Without Cabin,S,On Deck,Stanley,With Family,Not Milf
+496,0,3,"Yousseff, Mr. Gerious",male,,0,0,2627,14.4583,Without Cabin,C,On Deck,Yousseff,Alone,Not Milf
+497,1,1,"Eustis, Miss. Elizabeth Mussey",female,54.0,1,0,36947,78.2667,D20,C,In Cabin,Eustis,Alone,Not Milf
+498,0,3,"Shellard, Mr. Frederick William",male,,0,0,C.A. 6212,15.1,Without Cabin,S,On Deck,Shellard,Alone,Not Milf
+499,0,1,"Allison, Mrs. Hudson J C (Bessie Waldo Daniels)",female,25.0,1,2,113781,151.55,C22 C26,S,In Cabin,Allison,With Family,Not Milf
+500,0,3,"Svensson, Mr. Olof",male,24.0,0,0,350035,7.7958,Without Cabin,S,On Deck,Svensson,With Family,Not Milf
+501,0,3,"Calic, Mr. Petar",male,17.0,0,0,315086,8.6625,Without Cabin,S,On Deck,Calic,With Family,Not Milf
+502,0,3,"Canavan, Miss. Mary",female,21.0,0,0,364846,7.75,Without Cabin,Q,On Deck,Canavan,Alone,Not Milf
+503,0,3,"O'Sullivan, Miss. Bridget Mary",female,,0,0,330909,7.6292,Without Cabin,Q,On Deck,O'Sullivan,Alone,Not Milf
+504,0,3,"Laitinen, Miss. Kristina Sofia",female,37.0,0,0,4135,9.5875,Without Cabin,S,On Deck,Laitinen,Alone,Not Milf
+505,1,1,"Maioni, Miss. Roberta",female,16.0,0,0,110152,86.5,B79,S,In Cabin,Maioni,Alone,Not Milf
+506,0,1,"Penasco y Castellana, Mr. Victor de Satode",male,18.0,1,0,PC 17758,108.9,C65,C,In Cabin,Penasco y Castellana,With Family,Not Milf
+507,1,2,"Quick, Mrs. Frederick Charles (Jane Richards)",female,33.0,0,2,26360,26.0,Without Cabin,S,On Deck,Quick,With Family,Milf
+508,1,1,"Bradley, Mr. George (""George Arthur Brayton"")",male,,0,0,111427,26.55,Without Cabin,S,On Deck,Bradley,Alone,Not Milf
+509,0,3,"Olsen, Mr. Henry Margido",male,28.0,0,0,C 4001,22.525,Without Cabin,S,On Deck,Olsen,With Family,Not Milf
+510,1,3,"Lang, Mr. Fang",male,26.0,0,0,1601,56.4958,Without Cabin,S,On Deck,Lang,Alone,Not Milf
+511,1,3,"Daly, Mr. Eugene Patrick",male,29.0,0,0,382651,7.75,Without Cabin,Q,On Deck,Daly,With Family,Not Milf
+512,0,3,"Webber, Mr. James",male,,0,0,SOTON/OQ 3101316,8.05,Without Cabin,S,On Deck,Webber,With Family,Not Milf
+513,1,1,"McGough, Mr. James Robert",male,36.0,0,0,PC 17473,26.2875,E25,S,In Cabin,McGough,Alone,Not Milf
+514,1,1,"Rothschild, Mrs. Martin (Elizabeth L. Barrett)",female,54.0,1,0,PC 17603,59.4,Without Cabin,C,On Deck,Rothschild,Alone,Not Milf
+515,0,3,"Coleff, Mr. Satio",male,24.0,0,0,349209,7.4958,Without Cabin,S,On Deck,Coleff,With Family,Not Milf
+516,0,1,"Walker, Mr. William Anderson",male,47.0,0,0,36967,34.0208,D46,S,In Cabin,Walker,Alone,Not Milf
+517,1,2,"Lemore, Mrs. (Amelia Milley)",female,34.0,0,0,C.A. 34260,10.5,F33,S,In Cabin,Lemore,Alone,Not Milf
+518,0,3,"Ryan, Mr. Patrick",male,,0,0,371110,24.15,Without Cabin,Q,On Deck,Ryan,Alone,Not Milf
+519,1,2,"Angle, Mrs. William A (Florence ""Mary"" Agnes Hughes)",female,36.0,1,0,226875,26.0,Without Cabin,S,On Deck,Angle,Alone,Not Milf
+520,0,3,"Pavlovic, Mr. Stefo",male,32.0,0,0,349242,7.8958,Without Cabin,S,On Deck,Pavlovic,Alone,Not Milf
+521,1,1,"Perreault, Miss. Anne",female,30.0,0,0,12749,93.5,B73,S,In Cabin,Perreault,Alone,Not Milf
+522,0,3,"Vovk, Mr. Janko",male,22.0,0,0,349252,7.8958,Without Cabin,S,On Deck,Vovk,Alone,Not Milf
+523,0,3,"Lahoud, Mr. Sarkis",male,,0,0,2624,7.225,Without Cabin,C,On Deck,Lahoud,Alone,Not Milf
+524,1,1,"Hippach, Mrs. Louis Albert (Ida Sophia Fischer)",female,44.0,0,1,111361,57.9792,B18,C,In Cabin,Hippach,With Family,Milf
+525,0,3,"Kassem, Mr. Fared",male,,0,0,2700,7.2292,Without Cabin,C,On Deck,Kassem,Alone,Not Milf
+526,0,3,"Farrell, Mr. James",male,40.5,0,0,367232,7.75,Without Cabin,Q,On Deck,Farrell,Alone,Not Milf
+527,1,2,"Ridsdale, Miss. Lucy",female,50.0,0,0,W./C. 14258,10.5,Without Cabin,S,On Deck,Ridsdale,Alone,Not Milf
+528,0,1,"Farthing, Mr. John",male,,0,0,PC 17483,221.7792,C95,S,In Cabin,Farthing,Alone,Not Milf
+529,0,3,"Salonen, Mr. Johan Werner",male,39.0,0,0,3101296,7.925,Without Cabin,S,On Deck,Salonen,Alone,Not Milf
+530,0,2,"Hocking, Mr. Richard George",male,23.0,2,1,29104,11.5,Without Cabin,S,On Deck,Hocking,With Family,Not Milf
+531,1,2,"Quick, Miss. Phyllis May",female,2.0,1,1,26360,26.0,Without Cabin,S,On Deck,Quick,With Family,Not Milf
+532,0,3,"Toufik, Mr. Nakli",male,,0,0,2641,7.2292,Without Cabin,C,On Deck,Toufik,Alone,Not Milf
+533,0,3,"Elias, Mr. Joseph Jr",male,17.0,1,1,2690,7.2292,Without Cabin,C,On Deck,Elias,With Family,Not Milf
+534,1,3,"Peter, Mrs. Catherine (Catherine Rizk)",female,,0,2,2668,22.3583,Without Cabin,C,On Deck,Peter,With Family,Not Milf
+535,0,3,"Cacic, Miss. Marija",female,30.0,0,0,315084,8.6625,Without Cabin,S,On Deck,Cacic,With Family,Not Milf
+536,1,2,"Hart, Miss. Eva Miriam",female,7.0,0,2,F.C.C. 13529,26.25,Without Cabin,S,On Deck,Hart,With Family,Not Milf
+537,0,1,"Butt, Major. Archibald Willingham",male,45.0,0,0,113050,26.55,B38,S,In Cabin,Butt,Alone,Not Milf
+538,1,1,"LeRoy, Miss. Bertha",female,30.0,0,0,PC 17761,106.425,Without Cabin,C,On Deck,LeRoy,Alone,Not Milf
+539,0,3,"Risien, Mr. Samuel Beard",male,,0,0,364498,14.5,Without Cabin,S,On Deck,Risien,Alone,Not Milf
+540,1,1,"Frolicher, Miss. Hedwig Margaritha",female,22.0,0,2,13568,49.5,B39,C,In Cabin,Frolicher,Alone,Not Milf
+541,1,1,"Crosby, Miss. Harriet R",female,36.0,0,2,WE/P 5735,71.0,B22,S,In Cabin,Crosby,With Family,Milf
+542,0,3,"Andersson, Miss. Ingeborg Constanzia",female,9.0,4,2,347082,31.275,Without Cabin,S,On Deck,Andersson,With Family,Not Milf
+543,0,3,"Andersson, Miss. Sigrid Elisabeth",female,11.0,4,2,347082,31.275,Without Cabin,S,On Deck,Andersson,With Family,Not Milf
+544,1,2,"Beane, Mr. Edward",male,32.0,1,0,2908,26.0,Without Cabin,S,On Deck,Beane,With Family,Not Milf
+545,0,1,"Douglas, Mr. Walter Donald",male,50.0,1,0,PC 17761,106.425,C86,C,In Cabin,Douglas,Alone,Not Milf
+546,0,1,"Nicholson, Mr. Arthur Ernest",male,64.0,0,0,693,26.0,Without Cabin,S,On Deck,Nicholson,Alone,Not Milf
+547,1,2,"Beane, Mrs. Edward (Ethel Clarke)",female,19.0,1,0,2908,26.0,Without Cabin,S,On Deck,Beane,With Family,Not Milf
+548,1,2,"Padro y Manent, Mr. Julian",male,,0,0,SC/PARIS 2146,13.8625,Without Cabin,C,On Deck,Padro y Manent,Alone,Not Milf
+549,0,3,"Goldsmith, Mr. Frank John",male,33.0,1,1,363291,20.525,Without Cabin,S,On Deck,Goldsmith,With Family,Not Milf
+550,1,2,"Davies, Master. John Morgan Jr",male,8.0,1,1,C.A. 33112,36.75,Without Cabin,S,On Deck,Davies,With Family,Not Milf
+551,1,1,"Thayer, Mr. John Borland Jr",male,17.0,0,2,17421,110.8833,C70,C,In Cabin,Thayer,With Family,Not Milf
+552,0,2,"Sharp, Mr. Percival James R",male,27.0,0,0,244358,26.0,Without Cabin,S,On Deck,Sharp,Alone,Not Milf
+553,0,3,"O'Brien, Mr. Timothy",male,,0,0,330979,7.8292,Without Cabin,Q,On Deck,O'Brien,With Family,Not Milf
+554,1,3,"Leeni, Mr. Fahim (""Philip Zenni"")",male,22.0,0,0,2620,7.225,Without Cabin,C,On Deck,Leeni,Alone,Not Milf
+555,1,3,"Ohman, Miss. Velin",female,22.0,0,0,347085,7.775,Without Cabin,S,On Deck,Ohman,Alone,Not Milf
+556,0,1,"Wright, Mr. George",male,62.0,0,0,113807,26.55,Without Cabin,S,On Deck,Wright,Alone,Not Milf
+557,1,1,"Duff Gordon, Lady. (Lucille Christiana Sutherland) (""Mrs Morgan"")",female,48.0,1,0,11755,39.6,A16,C,In Cabin,Duff Gordon,With Family,Not Milf
+558,0,1,"Robbins, Mr. Victor",male,,0,0,PC 17757,227.525,Without Cabin,C,On Deck,Robbins,Alone,Not Milf
+559,1,1,"Taussig, Mrs. Emil (Tillie Mandelbaum)",female,39.0,1,1,110413,79.65,E67,S,In Cabin,Taussig,With Family,Milf
+560,1,3,"de Messemaeker, Mrs. Guillaume Joseph (Emma)",female,36.0,1,0,345572,17.4,Without Cabin,S,On Deck,de Messemaeker,Alone,Not Milf
+561,0,3,"Morrow, Mr. Thomas Rowan",male,,0,0,372622,7.75,Without Cabin,Q,On Deck,Morrow,Alone,Not Milf
+562,0,3,"Sivic, Mr. Husein",male,40.0,0,0,349251,7.8958,Without Cabin,S,On Deck,Sivic,Alone,Not Milf
+563,0,2,"Norman, Mr. Robert Douglas",male,28.0,0,0,218629,13.5,Without Cabin,S,On Deck,Norman,Alone,Not Milf
+564,0,3,"Simmons, Mr. John",male,,0,0,SOTON/OQ 392082,8.05,Without Cabin,S,On Deck,Simmons,Alone,Not Milf
+565,0,3,"Meanwell, Miss. (Marion Ogden)",female,,0,0,SOTON/O.Q. 392087,8.05,Without Cabin,S,On Deck,Meanwell,Alone,Not Milf
+566,0,3,"Davies, Mr. Alfred J",male,24.0,2,0,A/4 48871,24.15,Without Cabin,S,On Deck,Davies,With Family,Not Milf
+567,0,3,"Stoytcheff, Mr. Ilia",male,19.0,0,0,349205,7.8958,Without Cabin,S,On Deck,Stoytcheff,Alone,Not Milf
+568,0,3,"Palsson, Mrs. Nils (Alma Cornelia Berglund)",female,29.0,0,4,349909,21.075,Without Cabin,S,On Deck,Palsson,With Family,Not Milf
+569,0,3,"Doharr, Mr. Tannous",male,,0,0,2686,7.2292,Without Cabin,C,On Deck,Doharr,Alone,Not Milf
+570,1,3,"Jonsson, Mr. Carl",male,32.0,0,0,350417,7.8542,Without Cabin,S,On Deck,Jonsson,Alone,Not Milf
+571,1,2,"Harris, Mr. George",male,62.0,0,0,S.W./PP 752,10.5,Without Cabin,S,On Deck,Harris,With Family,Not Milf
+572,1,1,"Appleton, Mrs. Edward Dale (Charlotte Lamson)",female,53.0,2,0,11769,51.4792,C101,S,In Cabin,Appleton,Alone,Not Milf
+573,1,1,"Flynn, Mr. John Irwin (""Irving"")",male,36.0,0,0,PC 17474,26.3875,E25,S,In Cabin,Flynn,With Family,Not Milf
+574,1,3,"Kelly, Miss. Mary",female,,0,0,14312,7.75,Without Cabin,Q,On Deck,Kelly,With Family,Not Milf
+575,0,3,"Rush, Mr. Alfred George John",male,16.0,0,0,A/4. 20589,8.05,Without Cabin,S,On Deck,Rush,Alone,Not Milf
+576,0,3,"Patchett, Mr. George",male,19.0,0,0,358585,14.5,Without Cabin,S,On Deck,Patchett,Alone,Not Milf
+577,1,2,"Garside, Miss. Ethel",female,34.0,0,0,243880,13.0,Without Cabin,S,On Deck,Garside,Alone,Not Milf
+578,1,1,"Silvey, Mrs. William Baird (Alice Munger)",female,39.0,1,0,13507,55.9,E44,S,In Cabin,Silvey,With Family,Not Milf
+579,0,3,"Caram, Mrs. Joseph (Maria Elias)",female,,1,0,2689,14.4583,Without Cabin,C,On Deck,Caram,Alone,Not Milf
+580,1,3,"Jussila, Mr. Eiriik",male,32.0,0,0,STON/O 2. 3101286,7.925,Without Cabin,S,On Deck,Jussila,With Family,Not Milf
+581,1,2,"Christy, Miss. Julie Rachel",female,25.0,1,1,237789,30.0,Without Cabin,S,On Deck,Christy,Alone,Not Milf
+582,1,1,"Thayer, Mrs. John Borland (Marian Longstreth Morris)",female,39.0,1,1,17421,110.8833,C68,C,In Cabin,Thayer,With Family,Milf
+583,0,2,"Downton, Mr. William James",male,54.0,0,0,28403,26.0,Without Cabin,S,On Deck,Downton,Alone,Not Milf
+584,0,1,"Ross, Mr. John Hugo",male,36.0,0,0,13049,40.125,A10,C,In Cabin,Ross,Alone,Not Milf
+585,0,3,"Paulner, Mr. Uscher",male,,0,0,3411,8.7125,Without Cabin,C,On Deck,Paulner,Alone,Not Milf
+586,1,1,"Taussig, Miss. Ruth",female,18.0,0,2,110413,79.65,E68,S,In Cabin,Taussig,With Family,Not Milf
+587,0,2,"Jarvis, Mr. John Denzil",male,47.0,0,0,237565,15.0,Without Cabin,S,On Deck,Jarvis,Alone,Not Milf
+588,1,1,"Frolicher-Stehli, Mr. Maxmillian",male,60.0,1,1,13567,79.2,B41,C,In Cabin,Frolicher-Stehli,Alone,Not Milf
+589,0,3,"Gilinski, Mr. Eliezer",male,22.0,0,0,14973,8.05,Without Cabin,S,On Deck,Gilinski,Alone,Not Milf
+590,0,3,"Murdlin, Mr. Joseph",male,,0,0,A./5. 3235,8.05,Without Cabin,S,On Deck,Murdlin,Alone,Not Milf
+591,0,3,"Rintamaki, Mr. Matti",male,35.0,0,0,STON/O 2. 3101273,7.125,Without Cabin,S,On Deck,Rintamaki,Alone,Not Milf
+592,1,1,"Stephenson, Mrs. Walter Bertram (Martha Eustis)",female,52.0,1,0,36947,78.2667,D20,C,In Cabin,Stephenson,Alone,Not Milf
+593,0,3,"Elsbury, Mr. William James",male,47.0,0,0,A/5 3902,7.25,Without Cabin,S,On Deck,Elsbury,Alone,Not Milf
+594,0,3,"Bourke, Miss. Mary",female,,0,2,364848,7.75,Without Cabin,Q,On Deck,Bourke,With Family,Not Milf
+595,0,2,"Chapman, Mr. John Henry",male,37.0,1,0,SC/AH 29037,26.0,Without Cabin,S,On Deck,Chapman,With Family,Not Milf
+596,0,3,"Van Impe, Mr. Jean Baptiste",male,36.0,1,1,345773,24.15,Without Cabin,S,On Deck,Van Impe,With Family,Not Milf
+597,1,2,"Leitch, Miss. Jessie Wills",female,,0,0,248727,33.0,Without Cabin,S,On Deck,Leitch,Alone,Not Milf
+598,0,3,"Johnson, Mr. Alfred",male,49.0,0,0,LINE,0.0,Without Cabin,S,On Deck,Johnson,With Family,Not Milf
+599,0,3,"Boulos, Mr. Hanna",male,,0,0,2664,7.225,Without Cabin,C,On Deck,Boulos,With Family,Not Milf
+600,1,1,"Duff Gordon, Sir. Cosmo Edmund (""Mr Morgan"")",male,49.0,1,0,PC 17485,56.9292,A20,C,In Cabin,Duff Gordon,With Family,Not Milf
+601,1,2,"Jacobsohn, Mrs. Sidney Samuel (Amy Frances Christy)",female,24.0,2,1,243847,27.0,Without Cabin,S,On Deck,Jacobsohn,With Family,Not Milf
+602,0,3,"Slabenoff, Mr. Petco",male,,0,0,349214,7.8958,Without Cabin,S,On Deck,Slabenoff,Alone,Not Milf
+603,0,1,"Harrington, Mr. Charles H",male,,0,0,113796,42.4,Without Cabin,S,On Deck,Harrington,Alone,Not Milf
+604,0,3,"Torber, Mr. Ernst William",male,44.0,0,0,364511,8.05,Without Cabin,S,On Deck,Torber,Alone,Not Milf
+605,1,1,"Homer, Mr. Harry (""Mr E Haven"")",male,35.0,0,0,111426,26.55,Without Cabin,C,On Deck,Homer,Alone,Not Milf
+606,0,3,"Lindell, Mr. Edvard Bengtsson",male,36.0,1,0,349910,15.55,Without Cabin,S,On Deck,Lindell,Alone,Not Milf
+607,0,3,"Karaic, Mr. Milan",male,30.0,0,0,349246,7.8958,Without Cabin,S,On Deck,Karaic,Alone,Not Milf
+608,1,1,"Daniel, Mr. Robert Williams",male,27.0,0,0,113804,30.5,Without Cabin,S,On Deck,Daniel,Alone,Not Milf
+609,1,2,"Laroche, Mrs. Joseph (Juliette Marie Louise Lafargue)",female,22.0,1,2,SC/Paris 2123,41.5792,Without Cabin,C,On Deck,Laroche,With Family,Not Milf
+610,1,1,"Shutes, Miss. Elizabeth W",female,40.0,0,0,PC 17582,153.4625,C125,S,In Cabin,Shutes,Alone,Not Milf
+611,0,3,"Andersson, Mrs. Anders Johan (Alfrida Konstantia Brogren)",female,39.0,1,5,347082,31.275,Without Cabin,S,On Deck,Andersson,With Family,Milf
+612,0,3,"Jardin, Mr. Jose Neto",male,,0,0,SOTON/O.Q. 3101305,7.05,Without Cabin,S,On Deck,Jardin,Alone,Not Milf
+613,1,3,"Murphy, Miss. Margaret Jane",female,,1,0,367230,15.5,Without Cabin,Q,On Deck,Murphy,With Family,Not Milf
+614,0,3,"Horgan, Mr. John",male,,0,0,370377,7.75,Without Cabin,Q,On Deck,Horgan,Alone,Not Milf
+615,0,3,"Brocklebank, Mr. William Alfred",male,35.0,0,0,364512,8.05,Without Cabin,S,On Deck,Brocklebank,Alone,Not Milf
+616,1,2,"Herman, Miss. Alice",female,24.0,1,2,220845,65.0,Without Cabin,S,On Deck,Herman,With Family,Not Milf
+617,0,3,"Danbom, Mr. Ernst Gilbert",male,34.0,1,1,347080,14.4,Without Cabin,S,On Deck,Danbom,With Family,Not Milf
+618,0,3,"Lobb, Mrs. William Arthur (Cordelia K Stanlick)",female,26.0,1,0,A/5. 3336,16.1,Without Cabin,S,On Deck,Lobb,With Family,Not Milf
+619,1,2,"Becker, Miss. Marion Louise",female,4.0,2,1,230136,39.0,F4,S,In Cabin,Becker,With Family,Not Milf
+620,0,2,"Gavey, Mr. Lawrence",male,26.0,0,0,31028,10.5,Without Cabin,S,On Deck,Gavey,Alone,Not Milf
+621,0,3,"Yasbeck, Mr. Antoni",male,27.0,1,0,2659,14.4542,Without Cabin,C,On Deck,Yasbeck,With Family,Not Milf
+622,1,1,"Kimball, Mr. Edwin Nelson Jr",male,42.0,1,0,11753,52.5542,D19,S,In Cabin,Kimball,Alone,Not Milf
+623,1,3,"Nakid, Mr. Sahid",male,20.0,1,1,2653,15.7417,Without Cabin,C,On Deck,Nakid,With Family,Not Milf
+624,0,3,"Hansen, Mr. Henry Damsgaard",male,21.0,0,0,350029,7.8542,Without Cabin,S,On Deck,Hansen,With Family,Not Milf
+625,0,3,"Bowen, Mr. David John ""Dai""",male,21.0,0,0,54636,16.1,Without Cabin,S,On Deck,Bowen,Alone,Not Milf
+626,0,1,"Sutton, Mr. Frederick",male,61.0,0,0,36963,32.3208,D50,S,In Cabin,Sutton,Alone,Not Milf
+627,0,2,"Kirkland, Rev. Charles Leonard",male,57.0,0,0,219533,12.35,Without Cabin,Q,On Deck,Kirkland,Alone,Not Milf
+628,1,1,"Longley, Miss. Gretchen Fiske",female,21.0,0,0,13502,77.9583,D9,S,In Cabin,Longley,Alone,Not Milf
+629,0,3,"Bostandyeff, Mr. Guentcho",male,26.0,0,0,349224,7.8958,Without Cabin,S,On Deck,Bostandyeff,Alone,Not Milf
+630,0,3,"O'Connell, Mr. Patrick D",male,,0,0,334912,7.7333,Without Cabin,Q,On Deck,O'Connell,Alone,Not Milf
+631,1,1,"Barkworth, Mr. Algernon Henry Wilson",male,80.0,0,0,27042,30.0,A23,S,In Cabin,Barkworth,Alone,Not Milf
+632,0,3,"Lundahl, Mr. Johan Svensson",male,51.0,0,0,347743,7.0542,Without Cabin,S,On Deck,Lundahl,Alone,Not Milf
+633,1,1,"Stahelin-Maeglin, Dr. Max",male,32.0,0,0,13214,30.5,B50,C,In Cabin,Stahelin-Maeglin,Alone,Not Milf
+634,0,1,"Parr, Mr. William Henry Marsh",male,,0,0,112052,0.0,Without Cabin,S,On Deck,Parr,Alone,Not Milf
+635,0,3,"Skoog, Miss. Mabel",female,9.0,3,2,347088,27.9,Without Cabin,S,On Deck,Skoog,With Family,Not Milf
+636,1,2,"Davis, Miss. Mary",female,28.0,0,0,237668,13.0,Without Cabin,S,On Deck,Davis,Alone,Not Milf
+637,0,3,"Leinonen, Mr. Antti Gustaf",male,32.0,0,0,STON/O 2. 3101292,7.925,Without Cabin,S,On Deck,Leinonen,Alone,Not Milf
+638,0,2,"Collyer, Mr. Harvey",male,31.0,1,1,C.A. 31921,26.25,Without Cabin,S,On Deck,Collyer,With Family,Not Milf
+639,0,3,"Panula, Mrs. Juha (Maria Emilia Ojala)",female,41.0,0,5,3101295,39.6875,Without Cabin,S,On Deck,Panula,With Family,Milf
+640,0,3,"Thorneycroft, Mr. Percival",male,,1,0,376564,16.1,Without Cabin,S,On Deck,Thorneycroft,With Family,Not Milf
+641,0,3,"Jensen, Mr. Hans Peder",male,20.0,0,0,350050,7.8542,Without Cabin,S,On Deck,Jensen,With Family,Not Milf
+642,1,1,"Sagesser, Mlle. Emma",female,24.0,0,0,PC 17477,69.3,B35,C,In Cabin,Sagesser,Alone,Not Milf
+643,0,3,"Skoog, Miss. Margit Elizabeth",female,2.0,3,2,347088,27.9,Without Cabin,S,On Deck,Skoog,With Family,Not Milf
+644,1,3,"Foo, Mr. Choong",male,,0,0,1601,56.4958,Without Cabin,S,On Deck,Foo,Alone,Not Milf
+645,1,3,"Baclini, Miss. Eugenie",female,0.75,2,1,2666,19.2583,Without Cabin,C,On Deck,Baclini,With Family,Not Milf
+646,1,1,"Harper, Mr. Henry Sleeper",male,48.0,1,0,PC 17572,76.7292,D33,C,In Cabin,Harper,With Family,Not Milf
+647,0,3,"Cor, Mr. Liudevit",male,19.0,0,0,349231,7.8958,Without Cabin,S,On Deck,Cor,Alone,Not Milf
+648,1,1,"Simonius-Blumer, Col. Oberst Alfons",male,56.0,0,0,13213,35.5,A26,C,In Cabin,Simonius-Blumer,Alone,Not Milf
+649,0,3,"Willey, Mr. Edward",male,,0,0,S.O./P.P. 751,7.55,Without Cabin,S,On Deck,Willey,Alone,Not Milf
+650,1,3,"Stanley, Miss. Amy Zillah Elsie",female,23.0,0,0,CA. 2314,7.55,Without Cabin,S,On Deck,Stanley,With Family,Not Milf
+651,0,3,"Mitkoff, Mr. Mito",male,,0,0,349221,7.8958,Without Cabin,S,On Deck,Mitkoff,Alone,Not Milf
+652,1,2,"Doling, Miss. Elsie",female,18.0,0,1,231919,23.0,Without Cabin,S,On Deck,Doling,With Family,Not Milf
+653,0,3,"Kalvik, Mr. Johannes Halvorsen",male,21.0,0,0,8475,8.4333,Without Cabin,S,On Deck,Kalvik,Alone,Not Milf
+654,1,3,"O'Leary, Miss. Hanora ""Norah""",female,,0,0,330919,7.8292,Without Cabin,Q,On Deck,O'Leary,Alone,Not Milf
+655,0,3,"Hegarty, Miss. Hanora ""Nora""",female,18.0,0,0,365226,6.75,Without Cabin,Q,On Deck,Hegarty,Alone,Not Milf
+656,0,2,"Hickman, Mr. Leonard Mark",male,24.0,2,0,S.O.C. 14879,73.5,Without Cabin,S,On Deck,Hickman,With Family,Not Milf
+657,0,3,"Radeff, Mr. Alexander",male,,0,0,349223,7.8958,Without Cabin,S,On Deck,Radeff,Alone,Not Milf
+658,0,3,"Bourke, Mrs. John (Catherine)",female,32.0,1,1,364849,15.5,Without Cabin,Q,On Deck,Bourke,With Family,Milf
+659,0,2,"Eitemiller, Mr. George Floyd",male,23.0,0,0,29751,13.0,Without Cabin,S,On Deck,Eitemiller,Alone,Not Milf
+660,0,1,"Newell, Mr. Arthur Webster",male,58.0,0,2,35273,113.275,D48,C,In Cabin,Newell,With Family,Not Milf
+661,1,1,"Frauenthal, Dr. Henry William",male,50.0,2,0,PC 17611,133.65,Without Cabin,S,On Deck,Frauenthal,With Family,Not Milf
+662,0,3,"Badt, Mr. Mohamed",male,40.0,0,0,2623,7.225,Without Cabin,C,On Deck,Badt,Alone,Not Milf
+663,0,1,"Colley, Mr. Edward Pomeroy",male,47.0,0,0,5727,25.5875,E58,S,In Cabin,Colley,Alone,Not Milf
+664,0,3,"Coleff, Mr. Peju",male,36.0,0,0,349210,7.4958,Without Cabin,S,On Deck,Coleff,With Family,Not Milf
+665,1,3,"Lindqvist, Mr. Eino William",male,20.0,1,0,STON/O 2. 3101285,7.925,Without Cabin,S,On Deck,Lindqvist,Alone,Not Milf
+666,0,2,"Hickman, Mr. Lewis",male,32.0,2,0,S.O.C. 14879,73.5,Without Cabin,S,On Deck,Hickman,With Family,Not Milf
+667,0,2,"Butler, Mr. Reginald Fenton",male,25.0,0,0,234686,13.0,Without Cabin,S,On Deck,Butler,Alone,Not Milf
+668,0,3,"Rommetvedt, Mr. Knud Paust",male,,0,0,312993,7.775,Without Cabin,S,On Deck,Rommetvedt,Alone,Not Milf
+669,0,3,"Cook, Mr. Jacob",male,43.0,0,0,A/5 3536,8.05,Without Cabin,S,On Deck,Cook,Alone,Not Milf
+670,1,1,"Taylor, Mrs. Elmer Zebley (Juliet Cummins Wright)",female,,1,0,19996,52.0,C126,S,In Cabin,Taylor,With Family,Not Milf
+671,1,2,"Brown, Mrs. Thomas William Solomon (Elizabeth Catherine Ford)",female,40.0,1,1,29750,39.0,Without Cabin,S,On Deck,Brown,With Family,Milf
+672,0,1,"Davidson, Mr. Thornton",male,31.0,1,0,F.C. 12750,52.0,B71,S,In Cabin,Davidson,Alone,Not Milf
+673,0,2,"Mitchell, Mr. Henry Michael",male,70.0,0,0,C.A. 24580,10.5,Without Cabin,S,On Deck,Mitchell,Alone,Not Milf
+674,1,2,"Wilhelms, Mr. Charles",male,31.0,0,0,244270,13.0,Without Cabin,S,On Deck,Wilhelms,Alone,Not Milf
+675,0,2,"Watson, Mr. Ennis Hastings",male,,0,0,239856,0.0,Without Cabin,S,On Deck,Watson,Alone,Not Milf
+676,0,3,"Edvardsson, Mr. Gustaf Hjalmar",male,18.0,0,0,349912,7.775,Without Cabin,S,On Deck,Edvardsson,Alone,Not Milf
+677,0,3,"Sawyer, Mr. Frederick Charles",male,24.5,0,0,342826,8.05,Without Cabin,S,On Deck,Sawyer,Alone,Not Milf
+678,1,3,"Turja, Miss. Anna Sofia",female,18.0,0,0,4138,9.8417,Without Cabin,S,On Deck,Turja,Alone,Not Milf
+679,0,3,"Goodwin, Mrs. Frederick (Augusta Tyler)",female,43.0,1,6,CA 2144,46.9,Without Cabin,S,On Deck,Goodwin,With Family,Milf
+680,1,1,"Cardeza, Mr. Thomas Drake Martinez",male,36.0,0,1,PC 17755,512.3292,B51 B53 B55,C,In Cabin,Cardeza,Alone,Not Milf
+681,0,3,"Peters, Miss. Katie",female,,0,0,330935,8.1375,Without Cabin,Q,On Deck,Peters,Alone,Not Milf
+682,1,1,"Hassab, Mr. Hammad",male,27.0,0,0,PC 17572,76.7292,D49,C,In Cabin,Hassab,Alone,Not Milf
+683,0,3,"Olsvigen, Mr. Thor Anderson",male,20.0,0,0,6563,9.225,Without Cabin,S,On Deck,Olsvigen,Alone,Not Milf
+684,0,3,"Goodwin, Mr. Charles Edward",male,14.0,5,2,CA 2144,46.9,Without Cabin,S,On Deck,Goodwin,With Family,Not Milf
+685,0,2,"Brown, Mr. Thomas William Solomon",male,60.0,1,1,29750,39.0,Without Cabin,S,On Deck,Brown,With Family,Not Milf
+686,0,2,"Laroche, Mr. Joseph Philippe Lemercier",male,25.0,1,2,SC/Paris 2123,41.5792,Without Cabin,C,On Deck,Laroche,With Family,Not Milf
+687,0,3,"Panula, Mr. Jaako Arnold",male,14.0,4,1,3101295,39.6875,Without Cabin,S,On Deck,Panula,With Family,Not Milf
+688,0,3,"Dakic, Mr. Branko",male,19.0,0,0,349228,10.1708,Without Cabin,S,On Deck,Dakic,Alone,Not Milf
+689,0,3,"Fischer, Mr. Eberhard Thelander",male,18.0,0,0,350036,7.7958,Without Cabin,S,On Deck,Fischer,Alone,Not Milf
+690,1,1,"Madill, Miss. Georgette Alexandra",female,15.0,0,1,24160,211.3375,B5,S,In Cabin,Madill,Alone,Not Milf
+691,1,1,"Dick, Mr. Albert Adrian",male,31.0,1,0,17474,57.0,B20,S,In Cabin,Dick,With Family,Not Milf
+692,1,3,"Karun, Miss. Manca",female,4.0,0,1,349256,13.4167,Without Cabin,C,On Deck,Karun,Alone,Not Milf
+693,1,3,"Lam, Mr. Ali",male,,0,0,1601,56.4958,Without Cabin,S,On Deck,Lam,With Family,Not Milf
+694,0,3,"Saad, Mr. Khalil",male,25.0,0,0,2672,7.225,Without Cabin,C,On Deck,Saad,With Family,Not Milf
+695,0,1,"Weir, Col. John",male,60.0,0,0,113800,26.55,Without Cabin,S,On Deck,Weir,Alone,Not Milf
+696,0,2,"Chapman, Mr. Charles Henry",male,52.0,0,0,248731,13.5,Without Cabin,S,On Deck,Chapman,With Family,Not Milf
+697,0,3,"Kelly, Mr. James",male,44.0,0,0,363592,8.05,Without Cabin,S,On Deck,Kelly,With Family,Not Milf
+698,1,3,"Mullens, Miss. Katherine ""Katie""",female,,0,0,35852,7.7333,Without Cabin,Q,On Deck,Mullens,Alone,Not Milf
+699,0,1,"Thayer, Mr. John Borland",male,49.0,1,1,17421,110.8833,C68,C,In Cabin,Thayer,With Family,Not Milf
+700,0,3,"Humblen, Mr. Adolf Mathias Nicolai Olsen",male,42.0,0,0,348121,7.65,F G63,S,In Cabin,Humblen,Alone,Not Milf
+701,1,1,"Astor, Mrs. John Jacob (Madeleine Talmadge Force)",female,18.0,1,0,PC 17757,227.525,C62 C64,C,In Cabin,Astor,Alone,Not Milf
+702,1,1,"Silverthorne, Mr. Spencer Victor",male,35.0,0,0,PC 17475,26.2875,E24,S,In Cabin,Silverthorne,Alone,Not Milf
+703,0,3,"Barbara, Miss. Saiide",female,18.0,0,1,2691,14.4542,Without Cabin,C,On Deck,Barbara,With Family,Not Milf
+704,0,3,"Gallagher, Mr. Martin",male,25.0,0,0,36864,7.7417,Without Cabin,Q,On Deck,Gallagher,Alone,Not Milf
+705,0,3,"Hansen, Mr. Henrik Juul",male,26.0,1,0,350025,7.8542,Without Cabin,S,On Deck,Hansen,With Family,Not Milf
+706,0,2,"Morley, Mr. Henry Samuel (""Mr Henry Marshall"")",male,39.0,0,0,250655,26.0,Without Cabin,S,On Deck,Morley,With Family,Not Milf
+707,1,2,"Kelly, Mrs. Florence ""Fannie""",female,45.0,0,0,223596,13.5,Without Cabin,S,On Deck,Kelly,With Family,Not Milf
+708,1,1,"Calderhead, Mr. Edward Pennington",male,42.0,0,0,PC 17476,26.2875,E24,S,In Cabin,Calderhead,Alone,Not Milf
+709,1,1,"Cleaver, Miss. Alice",female,22.0,0,0,113781,151.55,Without Cabin,S,On Deck,Cleaver,Alone,Not Milf
+710,1,3,"Moubarek, Master. Halim Gonios (""William George"")",male,,1,1,2661,15.2458,Without Cabin,C,On Deck,Moubarek,With Family,Not Milf
+711,1,1,"Mayne, Mlle. Berthe Antonine (""Mrs de Villiers"")",female,24.0,0,0,PC 17482,49.5042,C90,C,In Cabin,Mayne,Alone,Not Milf
+712,0,1,"Klaber, Mr. Herman",male,,0,0,113028,26.55,C124,S,In Cabin,Klaber,Alone,Not Milf
+713,1,1,"Taylor, Mr. Elmer Zebley",male,48.0,1,0,19996,52.0,C126,S,In Cabin,Taylor,With Family,Not Milf
+714,0,3,"Larsson, Mr. August Viktor",male,29.0,0,0,7545,9.4833,Without Cabin,S,On Deck,Larsson,With Family,Not Milf
+715,0,2,"Greenberg, Mr. Samuel",male,52.0,0,0,250647,13.0,Without Cabin,S,On Deck,Greenberg,Alone,Not Milf
+716,0,3,"Soholt, Mr. Peter Andreas Lauritz Andersen",male,19.0,0,0,348124,7.65,F G73,S,In Cabin,Soholt,Alone,Not Milf
+717,1,1,"Endres, Miss. Caroline Louise",female,38.0,0,0,PC 17757,227.525,C45,C,In Cabin,Endres,Alone,Not Milf
+718,1,2,"Troutt, Miss. Edwina Celia ""Winnie""",female,27.0,0,0,34218,10.5,E101,S,In Cabin,Troutt,Alone,Not Milf
+719,0,3,"McEvoy, Mr. Michael",male,,0,0,36568,15.5,Without Cabin,Q,On Deck,McEvoy,Alone,Not Milf
+720,0,3,"Johnson, Mr. Malkolm Joackim",male,33.0,0,0,347062,7.775,Without Cabin,S,On Deck,Johnson,With Family,Not Milf
+721,1,2,"Harper, Miss. Annie Jessie ""Nina""",female,6.0,0,1,248727,33.0,Without Cabin,S,On Deck,Harper,With Family,Not Milf
+722,0,3,"Jensen, Mr. Svend Lauritz",male,17.0,1,0,350048,7.0542,Without Cabin,S,On Deck,Jensen,With Family,Not Milf
+723,0,2,"Gillespie, Mr. William Henry",male,34.0,0,0,12233,13.0,Without Cabin,S,On Deck,Gillespie,Alone,Not Milf
+724,0,2,"Hodges, Mr. Henry Price",male,50.0,0,0,250643,13.0,Without Cabin,S,On Deck,Hodges,Alone,Not Milf
+725,1,1,"Chambers, Mr. Norman Campbell",male,27.0,1,0,113806,53.1,E8,S,In Cabin,Chambers,With Family,Not Milf
+726,0,3,"Oreskovic, Mr. Luka",male,20.0,0,0,315094,8.6625,Without Cabin,S,On Deck,Oreskovic,With Family,Not Milf
+727,1,2,"Renouf, Mrs. Peter Henry (Lillian Jefferys)",female,30.0,3,0,31027,21.0,Without Cabin,S,On Deck,Renouf,With Family,Not Milf
+728,1,3,"Mannion, Miss. Margareth",female,,0,0,36866,7.7375,Without Cabin,Q,On Deck,Mannion,Alone,Not Milf
+729,0,2,"Bryhl, Mr. Kurt Arnold Gottfrid",male,25.0,1,0,236853,26.0,Without Cabin,S,On Deck,Bryhl,Alone,Not Milf
+730,0,3,"Ilmakangas, Miss. Pieta Sofia",female,25.0,1,0,STON/O2. 3101271,7.925,Without Cabin,S,On Deck,Ilmakangas,Alone,Not Milf
+731,1,1,"Allen, Miss. Elisabeth Walton",female,29.0,0,0,24160,211.3375,B5,S,In Cabin,Allen,With Family,Not Milf
+732,0,3,"Hassan, Mr. Houssein G N",male,11.0,0,0,2699,18.7875,Without Cabin,C,On Deck,Hassan,Alone,Not Milf
+733,0,2,"Knight, Mr. Robert J",male,,0,0,239855,0.0,Without Cabin,S,On Deck,Knight,Alone,Not Milf
+734,0,2,"Berriman, Mr. William John",male,23.0,0,0,28425,13.0,Without Cabin,S,On Deck,Berriman,Alone,Not Milf
+735,0,2,"Troupiansky, Mr. Moses Aaron",male,23.0,0,0,233639,13.0,Without Cabin,S,On Deck,Troupiansky,Alone,Not Milf
+736,0,3,"Williams, Mr. Leslie",male,28.5,0,0,54636,16.1,Without Cabin,S,On Deck,Williams,With Family,Not Milf
+737,0,3,"Ford, Mrs. Edward (Margaret Ann Watson)",female,48.0,1,3,W./C. 6608,34.375,Without Cabin,S,On Deck,Ford,With Family,Milf
+738,1,1,"Lesurer, Mr. Gustave J",male,35.0,0,0,PC 17755,512.3292,B101,C,In Cabin,Lesurer,Alone,Not Milf
+739,0,3,"Ivanoff, Mr. Kanio",male,,0,0,349201,7.8958,Without Cabin,S,On Deck,Ivanoff,Alone,Not Milf
+740,0,3,"Nankoff, Mr. Minko",male,,0,0,349218,7.8958,Without Cabin,S,On Deck,Nankoff,Alone,Not Milf
+741,1,1,"Hawksford, Mr. Walter James",male,,0,0,16988,30.0,D45,S,In Cabin,Hawksford,Alone,Not Milf
+742,0,1,"Cavendish, Mr. Tyrell William",male,36.0,1,0,19877,78.85,C46,S,In Cabin,Cavendish,Alone,Not Milf
+743,1,1,"Ryerson, Miss. Susan Parker ""Suzette""",female,21.0,2,2,PC 17608,262.375,B57 B59 B63 B66,C,In Cabin,Ryerson,With Family,Not Milf
+744,0,3,"McNamee, Mr. Neal",male,24.0,1,0,376566,16.1,Without Cabin,S,On Deck,McNamee,Alone,Not Milf
+745,1,3,"Stranden, Mr. Juho",male,31.0,0,0,STON/O 2. 3101288,7.925,Without Cabin,S,On Deck,Stranden,Alone,Not Milf
+746,0,1,"Crosby, Capt. Edward Gifford",male,70.0,1,1,WE/P 5735,71.0,B22,S,In Cabin,Crosby,With Family,Not Milf
+747,0,3,"Abbott, Mr. Rossmore Edward",male,16.0,1,1,C.A. 2673,20.25,Without Cabin,S,On Deck,Abbott,With Family,Not Milf
+748,1,2,"Sinkkonen, Miss. Anna",female,30.0,0,0,250648,13.0,Without Cabin,S,On Deck,Sinkkonen,Alone,Not Milf
+749,0,1,"Marvin, Mr. Daniel Warner",male,19.0,1,0,113773,53.1,D30,S,In Cabin,Marvin,Alone,Not Milf
+750,0,3,"Connaghton, Mr. Michael",male,31.0,0,0,335097,7.75,Without Cabin,Q,On Deck,Connaghton,Alone,Not Milf
+751,1,2,"Wells, Miss. Joan",female,4.0,1,1,29103,23.0,Without Cabin,S,On Deck,Wells,Alone,Not Milf
+752,1,3,"Moor, Master. Meier",male,6.0,0,1,392096,12.475,E121,S,In Cabin,Moor,With Family,Not Milf
+753,0,3,"Vande Velde, Mr. Johannes Joseph",male,33.0,0,0,345780,9.5,Without Cabin,S,On Deck,Vande Velde,Alone,Not Milf
+754,0,3,"Jonkoff, Mr. Lalio",male,23.0,0,0,349204,7.8958,Without Cabin,S,On Deck,Jonkoff,Alone,Not Milf
+755,1,2,"Herman, Mrs. Samuel (Jane Laver)",female,48.0,1,2,220845,65.0,Without Cabin,S,On Deck,Herman,With Family,Milf
+756,1,2,"Hamalainen, Master. Viljo",male,0.67,1,1,250649,14.5,Without Cabin,S,On Deck,Hamalainen,With Family,Not Milf
+757,0,3,"Carlsson, Mr. August Sigfrid",male,28.0,0,0,350042,7.7958,Without Cabin,S,On Deck,Carlsson,With Family,Not Milf
+758,0,2,"Bailey, Mr. Percy Andrew",male,18.0,0,0,29108,11.5,Without Cabin,S,On Deck,Bailey,Alone,Not Milf
+759,0,3,"Theobald, Mr. Thomas Leonard",male,34.0,0,0,363294,8.05,Without Cabin,S,On Deck,Theobald,Alone,Not Milf
+760,1,1,"Rothes, the Countess. of (Lucy Noel Martha Dyer-Edwards)",female,33.0,0,0,110152,86.5,B77,S,In Cabin,Rothes,Alone,Not Milf
+761,0,3,"Garfirth, Mr. John",male,,0,0,358585,14.5,Without Cabin,S,On Deck,Garfirth,Alone,Not Milf
+762,0,3,"Nirva, Mr. Iisakki Antino Aijo",male,41.0,0,0,SOTON/O2 3101272,7.125,Without Cabin,S,On Deck,Nirva,Alone,Not Milf
+763,1,3,"Barah, Mr. Hanna Assi",male,20.0,0,0,2663,7.2292,Without Cabin,C,On Deck,Barah,Alone,Not Milf
+764,1,1,"Carter, Mrs. William Ernest (Lucile Polk)",female,36.0,1,2,113760,120.0,B96 B98,S,In Cabin,Carter,With Family,Milf
+765,0,3,"Eklund, Mr. Hans Linus",male,16.0,0,0,347074,7.775,Without Cabin,S,On Deck,Eklund,Alone,Not Milf
+766,1,1,"Hogeboom, Mrs. John C (Anna Andrews)",female,51.0,1,0,13502,77.9583,D11,S,In Cabin,Hogeboom,Alone,Not Milf
+767,0,1,"Brewe, Dr. Arthur Jackson",male,,0,0,112379,39.6,Without Cabin,C,On Deck,Brewe,Alone,Not Milf
+768,0,3,"Mangan, Miss. Mary",female,30.5,0,0,364850,7.75,Without Cabin,Q,On Deck,Mangan,Alone,Not Milf
+769,0,3,"Moran, Mr. Daniel J",male,,1,0,371110,24.15,Without Cabin,Q,On Deck,Moran,With Family,Not Milf
+770,0,3,"Gronnestad, Mr. Daniel Danielsen",male,32.0,0,0,8471,8.3625,Without Cabin,S,On Deck,Gronnestad,Alone,Not Milf
+771,0,3,"Lievens, Mr. Rene Aime",male,24.0,0,0,345781,9.5,Without Cabin,S,On Deck,Lievens,Alone,Not Milf
+772,0,3,"Jensen, Mr. Niels Peder",male,48.0,0,0,350047,7.8542,Without Cabin,S,On Deck,Jensen,With Family,Not Milf
+773,0,2,"Mack, Mrs. (Mary)",female,57.0,0,0,S.O./P.P. 3,10.5,E77,S,In Cabin,Mack,Alone,Not Milf
+774,0,3,"Elias, Mr. Dibo",male,,0,0,2674,7.225,Without Cabin,C,On Deck,Elias,With Family,Not Milf
+775,1,2,"Hocking, Mrs. Elizabeth (Eliza Needs)",female,54.0,1,3,29105,23.0,Without Cabin,S,On Deck,Hocking,With Family,Milf
+776,0,3,"Myhrman, Mr. Pehr Fabian Oliver Malkolm",male,18.0,0,0,347078,7.75,Without Cabin,S,On Deck,Myhrman,Alone,Not Milf
+777,0,3,"Tobin, Mr. Roger",male,,0,0,383121,7.75,F38,Q,In Cabin,Tobin,Alone,Not Milf
+778,1,3,"Emanuel, Miss. Virginia Ethel",female,5.0,0,0,364516,12.475,Without Cabin,S,On Deck,Emanuel,Alone,Not Milf
+779,0,3,"Kilgannon, Mr. Thomas J",male,,0,0,36865,7.7375,Without Cabin,Q,On Deck,Kilgannon,Alone,Not Milf
+780,1,1,"Robert, Mrs. Edward Scott (Elisabeth Walton McMillan)",female,43.0,0,1,24160,211.3375,B3,S,In Cabin,Robert,Alone,Milf
+781,1,3,"Ayoub, Miss. Banoura",female,13.0,0,0,2687,7.2292,Without Cabin,C,On Deck,Ayoub,Alone,Not Milf
+782,1,1,"Dick, Mrs. Albert Adrian (Vera Gillespie)",female,17.0,1,0,17474,57.0,B20,S,In Cabin,Dick,With Family,Not Milf
+783,0,1,"Long, Mr. Milton Clyde",male,29.0,0,0,113501,30.0,D6,S,In Cabin,Long,Alone,Not Milf
+784,0,3,"Johnston, Mr. Andrew G",male,,1,2,W./C. 6607,23.45,Without Cabin,S,On Deck,Johnston,With Family,Not Milf
+785,0,3,"Ali, Mr. William",male,25.0,0,0,SOTON/O.Q. 3101312,7.05,Without Cabin,S,On Deck,Ali,With Family,Not Milf
+786,0,3,"Harmer, Mr. Abraham (David Lishin)",male,25.0,0,0,374887,7.25,Without Cabin,S,On Deck,Harmer,Alone,Not Milf
+787,1,3,"Sjoblom, Miss. Anna Sofia",female,18.0,0,0,3101265,7.4958,Without Cabin,S,On Deck,Sjoblom,Alone,Not Milf
+788,0,3,"Rice, Master. George Hugh",male,8.0,4,1,382652,29.125,Without Cabin,Q,On Deck,Rice,With Family,Not Milf
+789,1,3,"Dean, Master. Bertram Vere",male,1.0,1,2,C.A. 2315,20.575,Without Cabin,S,On Deck,Dean,With Family,Not Milf
+790,0,1,"Guggenheim, Mr. Benjamin",male,46.0,0,0,PC 17593,79.2,B82 B84,C,In Cabin,Guggenheim,Alone,Not Milf
+791,0,3,"Keane, Mr. Andrew ""Andy""",male,,0,0,12460,7.75,Without Cabin,Q,On Deck,Keane,With Family,Not Milf
+792,0,2,"Gaskell, Mr. Alfred",male,16.0,0,0,239865,26.0,Without Cabin,S,On Deck,Gaskell,Alone,Not Milf
+793,0,3,"Sage, Miss. Stella Anna",female,,8,2,CA. 2343,69.55,Without Cabin,S,On Deck,Sage,With Family,Not Milf
+794,0,1,"Hoyt, Mr. William Fisher",male,,0,0,PC 17600,30.6958,Without Cabin,C,On Deck,Hoyt,With Family,Not Milf
+795,0,3,"Dantcheff, Mr. Ristiu",male,25.0,0,0,349203,7.8958,Without Cabin,S,On Deck,Dantcheff,Alone,Not Milf
+796,0,2,"Otter, Mr. Richard",male,39.0,0,0,28213,13.0,Without Cabin,S,On Deck,Otter,Alone,Not Milf
+797,1,1,"Leader, Dr. Alice (Farnham)",female,49.0,0,0,17465,25.9292,D17,S,In Cabin,Leader,Alone,Not Milf
+798,1,3,"Osman, Mrs. Mara",female,31.0,0,0,349244,8.6833,Without Cabin,S,On Deck,Osman,Alone,Not Milf
+799,0,3,"Ibrahim Shawah, Mr. Yousseff",male,30.0,0,0,2685,7.2292,Without Cabin,C,On Deck,Ibrahim Shawah,Alone,Not Milf
+800,0,3,"Van Impe, Mrs. Jean Baptiste (Rosalie Paula Govaert)",female,30.0,1,1,345773,24.15,Without Cabin,S,On Deck,Van Impe,With Family,Milf
+801,0,2,"Ponesell, Mr. Martin",male,34.0,0,0,250647,13.0,Without Cabin,S,On Deck,Ponesell,Alone,Not Milf
+802,1,2,"Collyer, Mrs. Harvey (Charlotte Annie Tate)",female,31.0,1,1,C.A. 31921,26.25,Without Cabin,S,On Deck,Collyer,With Family,Milf
+803,1,1,"Carter, Master. William Thornton II",male,11.0,1,2,113760,120.0,B96 B98,S,In Cabin,Carter,With Family,Not Milf
+804,1,3,"Thomas, Master. Assad Alexander",male,0.42,0,1,2625,8.5167,Without Cabin,C,On Deck,Thomas,Alone,Not Milf
+805,1,3,"Hedman, Mr. Oskar Arvid",male,27.0,0,0,347089,6.975,Without Cabin,S,On Deck,Hedman,Alone,Not Milf
+806,0,3,"Johansson, Mr. Karl Johan",male,31.0,0,0,347063,7.775,Without Cabin,S,On Deck,Johansson,With Family,Not Milf
+807,0,1,"Andrews, Mr. Thomas Jr",male,39.0,0,0,112050,0.0,A36,S,In Cabin,Andrews,With Family,Not Milf
+808,0,3,"Pettersson, Miss. Ellen Natalia",female,18.0,0,0,347087,7.775,Without Cabin,S,On Deck,Pettersson,Alone,Not Milf
+809,0,2,"Meyer, Mr. August",male,39.0,0,0,248723,13.0,Without Cabin,S,On Deck,Meyer,With Family,Not Milf
+810,1,1,"Chambers, Mrs. Norman Campbell (Bertha Griggs)",female,33.0,1,0,113806,53.1,E8,S,In Cabin,Chambers,With Family,Not Milf
+811,0,3,"Alexander, Mr. William",male,26.0,0,0,3474,7.8875,Without Cabin,S,On Deck,Alexander,Alone,Not Milf
+812,0,3,"Lester, Mr. James",male,39.0,0,0,A/4 48871,24.15,Without Cabin,S,On Deck,Lester,Alone,Not Milf
+813,0,2,"Slemen, Mr. Richard James",male,35.0,0,0,28206,10.5,Without Cabin,S,On Deck,Slemen,Alone,Not Milf
+814,0,3,"Andersson, Miss. Ebba Iris Alfrida",female,6.0,4,2,347082,31.275,Without Cabin,S,On Deck,Andersson,With Family,Not Milf
+815,0,3,"Tomlin, Mr. Ernest Portage",male,30.5,0,0,364499,8.05,Without Cabin,S,On Deck,Tomlin,Alone,Not Milf
+816,0,1,"Fry, Mr. Richard",male,,0,0,112058,0.0,B102,S,In Cabin,Fry,Alone,Not Milf
+817,0,3,"Heininen, Miss. Wendla Maria",female,23.0,0,0,STON/O2. 3101290,7.925,Without Cabin,S,On Deck,Heininen,Alone,Not Milf
+818,0,2,"Mallet, Mr. Albert",male,31.0,1,1,S.C./PARIS 2079,37.0042,Without Cabin,C,On Deck,Mallet,With Family,Not Milf
+819,0,3,"Holm, Mr. John Fredrik Alexander",male,43.0,0,0,C 7075,6.45,Without Cabin,S,On Deck,Holm,Alone,Not Milf
+820,0,3,"Skoog, Master. Karl Thorsten",male,10.0,3,2,347088,27.9,Without Cabin,S,On Deck,Skoog,With Family,Not Milf
+821,1,1,"Hays, Mrs. Charles Melville (Clara Jennings Gregg)",female,52.0,1,1,12749,93.5,B69,S,In Cabin,Hays,With Family,Milf
+822,1,3,"Lulic, Mr. Nikola",male,27.0,0,0,315098,8.6625,Without Cabin,S,On Deck,Lulic,Alone,Not Milf
+823,0,1,"Reuchlin, Jonkheer. John George",male,38.0,0,0,19972,0.0,Without Cabin,S,On Deck,Reuchlin,Alone,Not Milf
+824,1,3,"Moor, Mrs. (Beila)",female,27.0,0,1,392096,12.475,E121,S,In Cabin,Moor,With Family,Not Milf
+825,0,3,"Panula, Master. Urho Abraham",male,2.0,4,1,3101295,39.6875,Without Cabin,S,On Deck,Panula,With Family,Not Milf
+826,0,3,"Flynn, Mr. John",male,,0,0,368323,6.95,Without Cabin,Q,On Deck,Flynn,With Family,Not Milf
+827,0,3,"Lam, Mr. Len",male,,0,0,1601,56.4958,Without Cabin,S,On Deck,Lam,With Family,Not Milf
+828,1,2,"Mallet, Master. Andre",male,1.0,0,2,S.C./PARIS 2079,37.0042,Without Cabin,C,On Deck,Mallet,With Family,Not Milf
+829,1,3,"McCormack, Mr. Thomas Joseph",male,,0,0,367228,7.75,Without Cabin,Q,On Deck,McCormack,Alone,Not Milf
+830,1,1,"Stone, Mrs. George Nelson (Martha Evelyn)",female,62.0,0,0,113572,80.0,B28,,In Cabin,Stone,Alone,Not Milf
+831,1,3,"Yasbeck, Mrs. Antoni (Selini Alexander)",female,15.0,1,0,2659,14.4542,Without Cabin,C,On Deck,Yasbeck,With Family,Not Milf
+832,1,2,"Richards, Master. George Sibley",male,0.83,1,1,29106,18.75,Without Cabin,S,On Deck,Richards,With Family,Not Milf
+833,0,3,"Saad, Mr. Amin",male,,0,0,2671,7.2292,Without Cabin,C,On Deck,Saad,With Family,Not Milf
+834,0,3,"Augustsson, Mr. Albert",male,23.0,0,0,347468,7.8542,Without Cabin,S,On Deck,Augustsson,Alone,Not Milf
+835,0,3,"Allum, Mr. Owen George",male,18.0,0,0,2223,8.3,Without Cabin,S,On Deck,Allum,Alone,Not Milf
+836,1,1,"Compton, Miss. Sara Rebecca",female,39.0,1,1,PC 17756,83.1583,E49,C,In Cabin,Compton,Alone,Milf
+837,0,3,"Pasic, Mr. Jakob",male,21.0,0,0,315097,8.6625,Without Cabin,S,On Deck,Pasic,Alone,Not Milf
+838,0,3,"Sirota, Mr. Maurice",male,,0,0,392092,8.05,Without Cabin,S,On Deck,Sirota,Alone,Not Milf
+839,1,3,"Chip, Mr. Chang",male,32.0,0,0,1601,56.4958,Without Cabin,S,On Deck,Chip,Alone,Not Milf
+840,1,1,"Marechal, Mr. Pierre",male,,0,0,11774,29.7,C47,C,In Cabin,Marechal,Alone,Not Milf
+841,0,3,"Alhomaki, Mr. Ilmari Rudolf",male,20.0,0,0,SOTON/O2 3101287,7.925,Without Cabin,S,On Deck,Alhomaki,Alone,Not Milf
+842,0,2,"Mudd, Mr. Thomas Charles",male,16.0,0,0,S.O./P.P. 3,10.5,Without Cabin,S,On Deck,Mudd,Alone,Not Milf
+843,1,1,"Serepeca, Miss. Augusta",female,30.0,0,0,113798,31.0,Without Cabin,C,On Deck,Serepeca,Alone,Not Milf
+844,0,3,"Lemberopolous, Mr. Peter L",male,34.5,0,0,2683,6.4375,Without Cabin,C,On Deck,Lemberopolous,Alone,Not Milf
+845,0,3,"Culumovic, Mr. Jeso",male,17.0,0,0,315090,8.6625,Without Cabin,S,On Deck,Culumovic,Alone,Not Milf
+846,0,3,"Abbing, Mr. Anthony",male,42.0,0,0,C.A. 5547,7.55,Without Cabin,S,On Deck,Abbing,Alone,Not Milf
+847,0,3,"Sage, Mr. Douglas Bullen",male,,8,2,CA. 2343,69.55,Without Cabin,S,On Deck,Sage,With Family,Not Milf
+848,0,3,"Markoff, Mr. Marin",male,35.0,0,0,349213,7.8958,Without Cabin,C,On Deck,Markoff,Alone,Not Milf
+849,0,2,"Harper, Rev. John",male,28.0,0,1,248727,33.0,Without Cabin,S,On Deck,Harper,With Family,Not Milf
+850,1,1,"Goldenberg, Mrs. Samuel L (Edwiga Grabowska)",female,,1,0,17453,89.1042,C92,C,In Cabin,Goldenberg,With Family,Not Milf
+851,0,3,"Andersson, Master. Sigvard Harald Elias",male,4.0,4,2,347082,31.275,Without Cabin,S,On Deck,Andersson,With Family,Not Milf
+852,0,3,"Svensson, Mr. Johan",male,74.0,0,0,347060,7.775,Without Cabin,S,On Deck,Svensson,With Family,Not Milf
+853,0,3,"Boulos, Miss. Nourelain",female,9.0,1,1,2678,15.2458,Without Cabin,C,On Deck,Boulos,With Family,Not Milf
+854,1,1,"Lines, Miss. Mary Conover",female,16.0,0,1,PC 17592,39.4,D28,S,In Cabin,Lines,Alone,Not Milf
+855,0,2,"Carter, Mrs. Ernest Courtenay (Lilian Hughes)",female,44.0,1,0,244252,26.0,Without Cabin,S,On Deck,Carter,With Family,Not Milf
+856,1,3,"Aks, Mrs. Sam (Leah Rosen)",female,18.0,0,1,392091,9.35,Without Cabin,S,On Deck,Aks,Alone,Not Milf
+857,1,1,"Wick, Mrs. George Dennick (Mary Hitchcock)",female,45.0,1,1,36928,164.8667,Without Cabin,S,On Deck,Wick,With Family,Milf
+858,1,1,"Daly, Mr. Peter Denis ",male,51.0,0,0,113055,26.55,E17,S,In Cabin,Daly,With Family,Not Milf
+859,1,3,"Baclini, Mrs. Solomon (Latifa Qurban)",female,24.0,0,3,2666,19.2583,Without Cabin,C,On Deck,Baclini,With Family,Not Milf
+860,0,3,"Razi, Mr. Raihed",male,,0,0,2629,7.2292,Without Cabin,C,On Deck,Razi,Alone,Not Milf
+861,0,3,"Hansen, Mr. Claus Peter",male,41.0,2,0,350026,14.1083,Without Cabin,S,On Deck,Hansen,With Family,Not Milf
+862,0,2,"Giles, Mr. Frederick Edward",male,21.0,1,0,28134,11.5,Without Cabin,S,On Deck,Giles,Alone,Not Milf
+863,1,1,"Swift, Mrs. Frederick Joel (Margaret Welles Barron)",female,48.0,0,0,17466,25.9292,D17,S,In Cabin,Swift,Alone,Not Milf
+864,0,3,"Sage, Miss. Dorothy Edith ""Dolly""",female,,8,2,CA. 2343,69.55,Without Cabin,S,On Deck,Sage,With Family,Not Milf
+865,0,2,"Gill, Mr. John William",male,24.0,0,0,233866,13.0,Without Cabin,S,On Deck,Gill,Alone,Not Milf
+866,1,2,"Bystrom, Mrs. (Karolina)",female,42.0,0,0,236852,13.0,Without Cabin,S,On Deck,Bystrom,Alone,Not Milf
+867,1,2,"Duran y More, Miss. Asuncion",female,27.0,1,0,SC/PARIS 2149,13.8583,Without Cabin,C,On Deck,Duran y More,Alone,Not Milf
+868,0,1,"Roebling, Mr. Washington Augustus II",male,31.0,0,0,PC 17590,50.4958,A24,S,In Cabin,Roebling,Alone,Not Milf
+869,0,3,"van Melkebeke, Mr. Philemon",male,,0,0,345777,9.5,Without Cabin,S,On Deck,van Melkebeke,Alone,Not Milf
+870,1,3,"Johnson, Master. Harold Theodor",male,4.0,1,1,347742,11.1333,Without Cabin,S,On Deck,Johnson,With Family,Not Milf
+871,0,3,"Balkic, Mr. Cerin",male,26.0,0,0,349248,7.8958,Without Cabin,S,On Deck,Balkic,Alone,Not Milf
+872,1,1,"Beckwith, Mrs. Richard Leonard (Sallie Monypeny)",female,47.0,1,1,11751,52.5542,D35,S,In Cabin,Beckwith,With Family,Milf
+873,0,1,"Carlsson, Mr. Frans Olof",male,33.0,0,0,695,5.0,B51 B53 B55,S,In Cabin,Carlsson,With Family,Not Milf
+874,0,3,"Vander Cruyssen, Mr. Victor",male,47.0,0,0,345765,9.0,Without Cabin,S,On Deck,Vander Cruyssen,Alone,Not Milf
+875,1,2,"Abelson, Mrs. Samuel (Hannah Wizosky)",female,28.0,1,0,P/PP 3381,24.0,Without Cabin,C,On Deck,Abelson,With Family,Not Milf
+876,1,3,"Najib, Miss. Adele Kiamie ""Jane""",female,15.0,0,0,2667,7.225,Without Cabin,C,On Deck,Najib,Alone,Not Milf
+877,0,3,"Gustafsson, Mr. Alfred Ossian",male,20.0,0,0,7534,9.8458,Without Cabin,S,On Deck,Gustafsson,With Family,Not Milf
+878,0,3,"Petroff, Mr. Nedelio",male,19.0,0,0,349212,7.8958,Without Cabin,S,On Deck,Petroff,With Family,Not Milf
+879,0,3,"Laleff, Mr. Kristo",male,,0,0,349217,7.8958,Without Cabin,S,On Deck,Laleff,Alone,Not Milf
+880,1,1,"Potter, Mrs. Thomas Jr (Lily Alexenia Wilson)",female,56.0,0,1,11767,83.1583,C50,C,In Cabin,Potter,Alone,Milf
+881,1,2,"Shelley, Mrs. William (Imanita Parrish Hall)",female,25.0,0,1,230433,26.0,Without Cabin,S,On Deck,Shelley,Alone,Not Milf
+882,0,3,"Markun, Mr. Johann",male,33.0,0,0,349257,7.8958,Without Cabin,S,On Deck,Markun,Alone,Not Milf
+883,0,3,"Dahlberg, Miss. Gerda Ulrika",female,22.0,0,0,7552,10.5167,Without Cabin,S,On Deck,Dahlberg,Alone,Not Milf
+884,0,2,"Banfield, Mr. Frederick James",male,28.0,0,0,C.A./SOTON 34068,10.5,Without Cabin,S,On Deck,Banfield,Alone,Not Milf
+885,0,3,"Sutehall, Mr. Henry Jr",male,25.0,0,0,SOTON/OQ 392076,7.05,Without Cabin,S,On Deck,Sutehall,Alone,Not Milf
+886,0,3,"Rice, Mrs. William (Margaret Norton)",female,39.0,0,5,382652,29.125,Without Cabin,Q,On Deck,Rice,With Family,Milf
+887,0,2,"Montvila, Rev. Juozas",male,27.0,0,0,211536,13.0,Without Cabin,S,On Deck,Montvila,Alone,Not Milf
+888,1,1,"Graham, Miss. Margaret Edith",female,19.0,0,0,112053,30.0,B42,S,In Cabin,Graham,With Family,Not Milf
+889,0,3,"Johnston, Miss. Catherine Helen ""Carrie""",female,,1,2,W./C. 6607,23.45,Without Cabin,S,On Deck,Johnston,With Family,Not Milf
+890,1,1,"Behr, Mr. Karl Howell",male,26.0,0,0,111369,30.0,C148,C,In Cabin,Behr,Alone,Not Milf
+891,0,3,"Dooley, Mr. Patrick",male,32.0,0,0,370376,7.75,Without Cabin,Q,On Deck,Dooley,Alone,Not Milf
